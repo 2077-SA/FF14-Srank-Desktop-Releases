@@ -1,0 +1,38 @@
+name: Aether community tooling self-test
+on:
+  push:
+    branches: [main]
+    paths: ['plugins/review/**', '.github/workflows/aether-community-selftest.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reviewer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python plugins/review/test_review.py
+  powershell:
+    runs-on: windows-latest
+    steps:
+      - name: Parse pinned public submission tools and reject invalid reports before login
+        shell: powershell
+        run: |
+          $ErrorActionPreference='Stop'
+          $base='https://raw.githubusercontent.com/2077-SA/FF14-Srank-Desktop-Releases/b98efff00f3b898348e49199752c43177652c609/plugins/tools/local-validator'
+          foreach ($name in @('Validate-AetherPlugin.ps1','Submit-AetherPlugin.ps1','Validate-And-Submit-AetherPlugin.ps1')) {
+            Invoke-WebRequest -UseBasicParsing "$base/$name" -OutFile $name
+            $tokens=$null; $errors=$null
+            [System.Management.Automation.Language.Parser]::ParseFile((Resolve-Path $name).Path,[ref]$tokens,[ref]$errors)|Out-Null
+            if ($errors.Count -gt 0) { throw ($errors|Out-String) }
+          }
+          '{"result":"invalid","sdk":1,"published":false}'|Set-Content validation-report.json -Encoding UTF8
+          $rejected=$false
+          try { & ./Submit-AetherPlugin.ps1 -Report ./validation-report.json } catch {
+            if ($_.Exception.Message -notlike '*successful local SDK*') { throw }
+            $rejected=$true
+          }
+          if (!$rejected) { throw 'Invalid report accepted' }
+          Write-Host 'PASS: syntax and fail-closed invalid report'

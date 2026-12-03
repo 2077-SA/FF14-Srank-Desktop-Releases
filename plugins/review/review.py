@@ -31,6 +31,7 @@ def inspect_package(data, receipt, login):
         for e in infos:
             n=e.filename; mode=(e.external_attr>>16)&0xffff
             require(re.fullmatch(r"[A-Za-z0-9_-][A-Za-z0-9_.-]{0,95}",n) and n.lower() not in seen and not e.is_dir() and stat.S_IFMT(mode) in (0,stat.S_IFREG) and not (e.flag_bits&1),"unsafe ZIP entry")
+            require(not n.endswith(".") and n.split(".")[0].upper() not in {"CON","PRN","AUX","NUL",*[f"COM{i}" for i in range(1,10)],*[f"LPT{i}" for i in range(1,10)]},"Windows reserved filename")
             require(n=="LICENSE" or pathlib.PurePosixPath(n).suffix.lower() in {".json",".js",".png",".ttf",".otf",".md",".txt"},"file type")
             require(e.file_size<=8*1024**2,"entry size");total+=e.file_size;require(total<=20*1024**2,"expansion budget");seen.add(n.lower())
         require("plugin.json" in z.namelist() and "cover.png" in z.namelist() and z.getinfo("plugin.json").file_size<=65536,"manifest/cover")
@@ -65,7 +66,9 @@ def collect(number, merged):
     for path in (p,zip_path):
         info=run("git","ls-tree",head,"--",path).decode()
         require(info.startswith("100644 blob "),"regular git blob required")
-    raw=run("git","show",f"{head}:{p}");require(len(raw)<=65536,"receipt size");receipt=decode(raw)
+    require(int(run("git","cat-file","-s",f"{head}:{p}"))<=65536,"receipt size")
+    require(int(run("git","cat-file","-s",f"{head}:{zip_path}"))<=20*1024**2,"ZIP blob size")
+    raw=run("git","show",f"{head}:{p}");receipt=decode(raw)
     data=run("git","show",f"{head}:{zip_path}")
     m=inspect_package(data,receipt,login)
     require(p==f"plugins/submissions/{login}/{m['id']}/{m['version']}/submission.json","identity path")
