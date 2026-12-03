@@ -29,9 +29,9 @@
       "id": "aether.beat-pulse",
       "name": "Beat Pulse · 音乐律动",
       "author": "Aether",
-      "version": "1.0.0",
-      "size": 3560,
-      "sha256": "95d14263df1e21ed03c852ab2bb9152e207f500869a96fd2c5205fc78e3c06b5",
+      "version": "1.1.0",
+      "size": 5442,
+      "sha256": "94ef548ab445056b53a3cb13e6dc35c28204885afc4106762f20fffaba482ef2",
       "owner": "status",
       "presentation": {
         "updated_on": "2026-12-03"
