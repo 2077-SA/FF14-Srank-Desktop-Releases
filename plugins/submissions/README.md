@@ -1,3 +1,3 @@
-# 投稿区
+# 投稿入口已迁移
 
-每个插件独立目录，包含 plugin.json、入口、必要资源、cover.png、README、LICENSE，以及本地 --plugin-test / --plugin-pack 的结果。提交 PR 至 aether-store，审核完成前不得进入 stable。作者必须声明有权分发所有素材。禁止上传真实用户数据、凭证或任意 EXE。
+请使用 [一键校验与自动投稿工具](../tools/local-validator/README.md)，投稿 PR 目标为 [aether-submissions](https://github.com/2077-SA/FF14-Srank-Desktop-Releases/tree/aether-submissions)，不是正式 aether-store 分支。
