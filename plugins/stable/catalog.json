@@ -36,6 +36,18 @@
       "presentation": {
         "updated_on": "2026-12-03"
       }
+    },
+    {
+      "id": "aether.et-quick-target",
+      "name": "ET 快捷目标",
+      "author": "Aether",
+      "version": "1.0.0",
+      "size": 4212,
+      "sha256": "a9abbcebf86cfe38e42eef911452486ea39e3875c97c292d89a1d07925076cd8",
+      "owner": "status",
+      "presentation": {
+        "updated_on": "2026-12-03"
+      }
     }
   ]
 }
