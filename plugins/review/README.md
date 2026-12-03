@@ -1,0 +1,3 @@
+# Community review
+
+Trusted review code lives on main, separate from the intake branch and stable catalog. Do not merge PRs that alter anything except the two submission files; inspect license, content, and static review. A merged PR triggers a separate Windows validation workflow, then an isolated publication job. No source from PRs is executed in pull_request_target. Native validation uses the official host in a disposable read-only job, without release credentials; publishing job re-fetches exact bytes and validates hash/ownership. No Actions Artifact storage. The repository owner must configure branch protection and check Actions permissions; a failed workflow does not publish. Initial real third-party end-to-end verification pending.

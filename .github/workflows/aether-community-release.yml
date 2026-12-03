@@ -1,0 +1,131 @@
+name: Aether approved community release
+on:
+  workflow_dispatch:
+    inputs:
+      pr:
+        description: Merged community submission PR number
+        required: true
+        type: string
+permissions:
+  contents: read
+  pull-requests: read
+concurrency:
+  group: aether-community-stable
+  cancel-in-progress: false
+jobs:
+  preflight:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      head: ${{ steps.identity.outputs.head }}
+      hash: ${{ steps.identity.outputs.hash }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Confirm approved immutable package
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ inputs.pr }}
+        run: python plugins/review/review.py collect "$PR" merged
+      - id: identity
+        run: |
+          python -c 'import json,os; m=json.load(open("aether-candidate/meta.json",encoding="utf-8")); open(os.environ["GITHUB_OUTPUT"],"a").write("head="+m["head"]+"\n"+"hash="+m["receipt"]["sha256"]+"\n")'
+  native:
+    needs: preflight
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Collect exact approved package
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ inputs.pr }}
+          EXPECTED_HEAD: ${{ needs.preflight.outputs.head }}
+          EXPECTED_HASH: ${{ needs.preflight.outputs.hash }}
+        run: |
+          python plugins/review/review.py collect $env:PR merged
+          if ($LASTEXITCODE -ne 0) { throw 'Collection failed' }
+          $m=Get-Content aether-candidate/meta.json -Raw -Encoding utf8|ConvertFrom-Json
+          if ($m.head -ne $env:EXPECTED_HEAD -or $m.receipt.sha256 -ne $env:EXPECTED_HASH) { throw 'Candidate changed' }
+      - name: Run exact official Windows SDK (read-only job; no release secrets)
+        shell: pwsh
+        run: |
+          $ErrorActionPreference='Stop'
+          Invoke-WebRequest 'https://github.com/2077-SA/FF14-Srank-Desktop-Releases/releases/download/v0.5.5.1/FF14-Srank-Desktop-win-x64.zip' -OutFile host.zip
+          if ((Get-FileHash host.zip -Algorithm SHA256).Hash.ToLowerInvariant() -ne 'a479716d7c92e4d6ec13bb4f5224c8de10b631766c8be50f9ebb72705a3c21c1') { throw 'Host hash mismatch' }
+          Expand-Archive host.zip host
+          $root=Join-Path $env:LOCALAPPDATA 'FF14 Srank Desktop'
+          if (Test-Path $root) { throw 'Expected clean profile' }
+          $island=Join-Path $root 'DynamicIsland'
+          New-Item -ItemType Directory -Force $island,(Join-Path $root 'Extensions')|Out-Null
+          '{"SchemaVersion":1,"Enabled":true,"NativeDaozai":true}'|Set-Content (Join-Path $island 'preferences-v1.json') -Encoding utf8
+          '0.5.5.1'|Set-Content (Join-Path $root 'Extensions/last-read-release-notes.txt') -Encoding ascii
+          $owner=Start-Process (Resolve-Path 'host/FF14 Srank Desktop.exe').Path -PassThru
+          $native=$null
+          try {
+            $deadline=(Get-Date).AddSeconds(120)
+            do {
+              Start-Sleep -Seconds 2
+              $native=Get-Process -Name daozai -ErrorAction SilentlyContinue|Where-Object {$_.Path -like "$island\NativeBundles\*"}|Select-Object -First 1
+            } until ($native -or (Get-Date) -ge $deadline)
+            if (!$native) { throw 'Native engine not extracted' }
+            $engine=$native.Path
+          } finally {
+            if (!$owner.HasExited) { Stop-Process -Id $owner.Id -Force }
+            if ($native -and !$native.WaitForExit(20000)) { Stop-Process -Id $native.Id -Force }
+          }
+          foreach ($e in Get-ChildItem Env:) {
+            if ($e.Name -match '(?i)^(SRANK_|DAOZAI_|ACTIONS_|GH_|GITHUB_)|KEY|TOKEN|SECRET|PASSWORD|CREDENTIAL|PROXY') { [Environment]::SetEnvironmentVariable($e.Name,$null,'Process') }
+          }
+          $env:DAOZAI_DATA_DIR=Join-Path $env:RUNNER_TEMP 'community-isolated'
+          $manifest=(Resolve-Path 'aether-candidate/source/plugin.json').Path
+          $zip=(Resolve-Path 'aether-candidate/plugin.zip').Path
+          $repack=Join-Path (Get-Location).Path 'repacked.zip'
+          $hash=(Get-FileHash $zip -Algorithm SHA256).Hash.ToLowerInvariant()
+          & $engine --plugin-test $manifest|Out-Host
+          if ($LASTEXITCODE -ne 0) { throw 'Native test failed' }
+          & $engine --plugin-pack $manifest $repack|Out-Host
+          if ($LASTEXITCODE -ne 0 -or (Get-FileHash $repack -Algorithm SHA256).Hash.ToLowerInvariant() -ne $hash) { throw 'Native canonical re-pack mismatch' }
+          New-Item -ItemType Directory preview|Out-Null
+          '{"format":1,"plugins":[]}'|Set-Content preview/catalog.json -Encoding utf8NoBOM
+          & $engine --plugin-submit $zip (Resolve-Path preview/catalog.json).Path|Out-Host
+          if ($LASTEXITCODE -ne 0) { throw 'Native simulated publication failed' }
+          $row=(Get-Content preview/catalog.json -Raw -Encoding utf8|ConvertFrom-Json).plugins[0]
+          $m=Get-Content aether-candidate/meta.json -Raw -Encoding utf8|ConvertFrom-Json
+          if ($row.id -ne $m.receipt.plugin -or $row.version -ne $m.receipt.version -or $row.sha256 -ne $hash -or $row.size -ne (Get-Item $zip).Length) { throw 'Native catalog mismatch' }
+          Write-Host "Native verified: $hash"
+  publish:
+    needs: [preflight, native]
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: write
+      pull-requests: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Re-fetch approved bytes and atomically publish without executing them
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ inputs.pr }}
+          EXPECTED_HEAD: ${{ needs.preflight.outputs.head }}
+          EXPECTED_HASH: ${{ needs.preflight.outputs.hash }}
+        run: |
+          set -euo pipefail
+          python plugins/review/review.py collect "$PR" merged
+          git clone --single-branch --branch aether-store "https://github.com/$GITHUB_REPOSITORY.git" store
+          python plugins/review/review.py publish store "$EXPECTED_HEAD" "$EXPECTED_HASH"
+          git -C store add -- plugins/stable/catalog.json plugins/stable/plugin-*.zip plugins/community-owners.json
+          test "$(git -C store diff --cached --name-only | wc -l)" -eq 3
+          git -C store -c user.name="Aether Store" -c user.email="aether-store@users.noreply.github.com" commit -m "Publish reviewed community plugin PR $PR"
+          gh auth setup-git
+          git -C store push origin HEAD:refs/heads/aether-store
+          echo "Published $(git -C store rev-parse HEAD)"

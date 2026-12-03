@@ -1,0 +1,40 @@
+name: Aether community submission
+on:
+  pull_request_target:
+    branches: [aether-submissions]
+    types: [opened, reopened, synchronize, closed]
+permissions:
+  contents: read
+  pull-requests: read
+jobs:
+  static-review:
+    if: github.event.action != 'closed' || github.event.pull_request.merged == true
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Validate data only; never execute PR content
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+          MERGED: ${{ github.event.pull_request.merged }}
+        run: |
+          mode=open
+          if [ "$MERGED" = true ]; then mode=merged; fi
+          python plugins/review/review.py collect "$PR" "$mode"
+  dispatch-approved:
+    if: github.event.action == 'closed' && github.event.pull_request.merged == true
+    needs: static-review
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+      contents: read
+    steps:
+      - name: Start independent native review after maintainer merge
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+        run: gh workflow run aether-community-release.yml --repo "$GITHUB_REPOSITORY" --ref main -f pr="$PR"
