@@ -1,0 +1,27 @@
+[
+  {
+    "Author": "Aether",
+    "Name": "Aether Game Bridge",
+    "InternalName": "AetherGameBridge",
+    "AssemblyVersion": "0.6.0.3",
+    "DalamudApiLevel": 15,
+    "ApplicableVersion": "2026.11.25.0000.0000",
+    "MinimumDalamudVersion": "15.0.4.2",
+    "Description": "Aether 本机游戏数据、手动确认传送和密语测试。开发测试版本，真实游戏功能需实测。",
+    "Punchline": "Aether 悬浮窗桥接（测试版）",
+    "LoadRequiredState": 1,
+    "AcceptsFeedback": false,
+    "IsHide": false,
+    "Tags": [
+      "Aether",
+      "GameBridge"
+    ],
+    "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases/releases/download/v0.6.0.3/Aether-GameBridge-CN-API15.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases/releases/download/v0.6.0.3/Aether-GameBridge-CN-API15.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases/releases/download/v0.6.0.3/Aether-GameBridge-CN-API15.zip",
+    "IsTestingExclusive": false,
+    "LastUpdate": 1796386433,
+    "Changelog": "原生远程更新、双端版本识别及密语测试；测试版。"
+  }
+]
