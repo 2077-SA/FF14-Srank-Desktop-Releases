@@ -3,11 +3,11 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.0.3.0",
+    "AssemblyVersion": "1.0.4.0",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
-    "Description": "全国服 S 怪监控、版本筛选、快捷传送、游戏内速览及本地事件识别。Windows CI 编译及回归通过；实际游戏验收待确认。",
+    "Description": "全国服 S 怪监控、横向小区与版本筛选、地图排点、水晶样式快捷传送、游戏内速览及 ET 倒计时。Windows CI 编译与回归通过；游戏内实际验收待确认。",
     "Punchline": "全国服狩猎监控与快捷传送",
     "LoadRequiredState": 1,
     "AcceptsFeedback": false,
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.0.3.0/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.0.3.0/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.0.3.0/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.0.4.0/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.0.4.0/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.0.4.0/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1796719106,
-    "Changelog": "1.0.3：2.0–7.0 版本筛选、同名 S 怪筛选、快进闸排序、每分钟自动同步、可移动速览、桌面端检测、原生气息监听、聊天点击传送及原生地图坐标。",
+    "LastUpdate": 1796721378,
+    "Changelog": "1.0.4：横向小区多选与版本筛选、原生地图目标解析、水晶字符聊天传送、速览直达主窗与排点、ET 目标倒计时、筛选和关注持久化、恶名精英气息地区推断（非目击确认）。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-brand.png"
   }
 ]
