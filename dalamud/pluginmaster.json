@@ -17,11 +17,11 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases/releases/download/fusion-v1.0.2.0/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases/releases/download/fusion-v1.0.2.0/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases/releases/download/fusion-v1.0.2.0/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.0.2.0/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.0.2.0/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.0.2.0/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1796716887,
+    "LastUpdate": 1796717332,
     "Changelog": "1.0.2：监控首页重构、服务器侧栏、中文怪名、关注与默语、天气窗口、地图分类传送、可点击聊天链接、内置候选点。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-icon.png"
   }
