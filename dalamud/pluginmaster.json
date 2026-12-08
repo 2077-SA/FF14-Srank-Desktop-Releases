@@ -1,14 +1,14 @@
 [
   {
     "Author": "Aether",
-    "Name": "FF14 Srank Fusion · 1.0.1 远程测试版",
+    "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.0.1.0",
+    "AssemblyVersion": "1.0.2.0",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
-    "Description": "Fusion 全国服监控、桥接重连、原生菜单与地图入口。实际游戏验收尚未完成。",
-    "Punchline": "Aether 悬浮窗桥接（测试版）",
+    "Description": "全国服 S 怪监控、中文列表、地图排点、快捷传送与本地提醒。Windows 编译与回归通过，游戏内验收待确认。",
+    "Punchline": "全国服狩猎监控与快捷传送",
     "LoadRequiredState": 1,
     "AcceptsFeedback": false,
     "IsHide": false,
@@ -17,11 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases/releases/download/v1.0.1/Fusion-1.0.1-Dalamud-CN-API15.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases/releases/download/v1.0.1/Fusion-1.0.1-Dalamud-CN-API15.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases/releases/download/v1.0.1/Fusion-1.0.1-Dalamud-CN-API15.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases/releases/download/fusion-v1.0.2.0/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases/releases/download/fusion-v1.0.2.0/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases/releases/download/fusion-v1.0.2.0/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1796714619,
-    "Changelog": "1.0.1：四大区筛选、桥接重连及游戏原生菜单；已完成自动化构建，游戏内验收待确认。"
+    "LastUpdate": 1796716887,
+    "Changelog": "1.0.2：监控首页重构、服务器侧栏、中文怪名、关注与默语、天气窗口、地图分类传送、可点击聊天链接、内置候选点。",
+    "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-icon.png"
   }
 ]
