@@ -3,11 +3,11 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.0.5.0",
+    "AssemblyVersion": "1.0.7.0",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
-    "Description": "全国服 S 怪监控、地图排点、天气前置倒计时、快捷传送收藏、聊天坐标推荐、跨界路线及水晶悬浮入口。Windows CI 编译与回归通过；实际游戏验收待确认。",
+    "Description": "全国服 S 怪监控、地图排点、跨界与快捷传送、Sonar 格式聊天报告及可选 vnavmesh 地面寻路。Windows CI 编译与回归通过；实际游戏验收待确认。",
     "Punchline": "全国服狩猎监控与快捷传送",
     "LoadRequiredState": 1,
     "AcceptsFeedback": false,
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.0.5.0/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.0.5.0/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.0.5.0/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.0.7.0/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.0.7.0/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.0.7.0/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1796723152,
-    "Changelog": "1.0.5：版本多选、小区侧栏、ET 点击修复、全局水晶入口、47 个野外地图预设 ID、持续前置倒计时、传送收藏与聊天坐标推荐、四大区跨界面板及可调距离弹窗。跨界须原生确认，尚未实测。",
+    "LastUpdate": 1796725178,
+    "Changelog": "1.0.7（含1.0.6）：跨界自动选区选服与可选自动确认；Sonar格式本地出货识别、去重、聊天传送链接、费用确认、最近水晶传送及可选vnavmesh地面寻路。外部报告非目击确认，不覆盖CD；游戏内兼容性待实测。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-brand.png"
   }
 ]
