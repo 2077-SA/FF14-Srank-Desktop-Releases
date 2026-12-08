@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.8.7.0",
+    "AssemblyVersion": "1.8.8.0",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.7.0/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.7.0/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.7.0/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.8.0/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.8.0/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.8.0/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1796737730,
-    "Changelog": "1.8.6 + 1.8.7 累计更新（可从 1.8.5 直接升级）：新增一键返回原服、常用服务器与四大区快捷选服、速览快捷传送、双端出货联动及 Fusion 跨服状态提示；修复47只S怪原生地图预设，保留804个候选坐标，点击排点打开目标地图、点击坐标定位，内置完整资料优先，当前地图匹配时识别分线。无需额外地图图片。兼容传送引擎仍受已验证目标限制。Windows CI 已通过，游戏内实测待确认。",
+    "LastUpdate": 1796740395,
+    "Changelog": "1.8.8 累计更新：修复豆豆柴五服新旧 ID 冲突，适配合区 DC 101；新增排点坐标双击传送至最近已解锁水晶、水晶名称双击传送及重复请求防护；界面自动读取程序集版本。包含 1.8.6 快捷跨服与双端出货联动、1.8.7 原生地图预设修复。Windows CI 通过，游戏内实测待确认。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-brand.png"
   }
 ]
