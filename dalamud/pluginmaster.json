@@ -3,11 +3,11 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.8.3.0",
+    "AssemblyVersion": "1.8.4.0",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
-    "Description": "全国服 S 怪监控、地图排点、跨界传送与一键智能追踪。",
+    "Description": "全国服 S 怪监控、地图排点、跨界传送与智能追踪（跨界暂用手动选服兼容模式）。",
     "Punchline": "全国服狩猎监控与快捷传送",
     "LoadRequiredState": 1,
     "AcceptsFeedback": false,
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.3.0/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.3.0/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.3.0/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.4.0/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.4.0/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.4.0/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1796731135,
-    "Changelog": "1.8.3：重构跨界传送与智能追踪；优化自动寻路和任务稳定性。游戏内效果待实测。",
+    "LastUpdate": 1796732091,
+    "Changelog": "1.8.4：移除高风险原生列表遍历；暂用手动选服兼容模式；更新苹果风渐变背景。游戏内稳定性待实测。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-brand.png"
   }
 ]
