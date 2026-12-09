@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.8.17.5",
+    "AssemblyVersion": "1.8.17.6",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.17.5/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.17.5/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.17.5/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.17.6/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.17.6/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.17.6/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1796857508,
-    "Changelog": "1.8.17.5：新增施工助手：支持27条施工规则、游戏日志自动计数、手动校正、按服务器与分线及CD轮次隔离、尝试成功与失败记录及进度快照、本地异步存档和45分钟无活动过期机制；新增小水晶及速览入口和 /srankbuild 指令。",
+    "LastUpdate": 1796858746,
+    "Changelog": "1.8.17.6：优化智能追踪：起飞或地面移动前通过本地默语提示预计等待位置、地图坐标及距离；确认抵达后发送一次完成通知并自动关闭追踪状态窗口，失败、超时或取消时保留状态。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-brand.png"
   }
 ]
