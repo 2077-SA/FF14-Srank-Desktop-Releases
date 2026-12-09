@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.8.12.0",
+    "AssemblyVersion": "1.8.13.0",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.12.0/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.12.0/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.12.0/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.13.0/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.13.0/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.13.0/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1796798796,
-    "Changelog": "1.8.12：速览一键传送；天气前置预览与倒计时；原生聊天排点、排除与撤销；剩余点位路线及双端共享排点协议；聊天 ET 预约识别、校准及确认；S 怪等待距离默认30米、保持坐骑与抵达距离默语。",
+    "LastUpdate": 1796802908,
+    "Changelog": "1.8.13：优化原生 UI 生命周期与地图切换保护；减少状态轮询及重复数据扫描；天气前置后台分批计算、排点异步读写、地图资源缓存；新增 UI 耗时监控及异常暂停恢复；优化插件卸载清理和跨界任务互斥。批量地图标记改为原生可点击坐标链接。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-brand.png"
   }
 ]
