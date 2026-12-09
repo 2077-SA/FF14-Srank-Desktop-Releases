@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.8.17.1",
+    "AssemblyVersion": "1.8.17.2",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.17.1/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.17.1/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.17.1/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.17.2/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.17.2/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.17.2/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1796851498,
-    "Changelog": "1.8.17.1：小队快捷操作改为直接提交游戏原生离队与解散指令，解散仅队长可用并增加二次确认；速览筛选工具栏支持折叠并记忆状态，保留原有筛选和列表功能。",
+    "LastUpdate": 1796852398,
+    "Changelog": "1.8.17.2：新增都市传送网独立感应窗口，靠近主城大水晶自动弹出，支持5–10米距离调节及透明度设置；都市小水晶可加入常用传送，收藏跨窗口同步，并通过兼容 Lifestream 尝试都市接驳。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-brand.png"
   }
 ]
