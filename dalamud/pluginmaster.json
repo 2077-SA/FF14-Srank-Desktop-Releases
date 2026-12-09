@@ -23,6 +23,6 @@
     "IsTestingExclusive": false,
     "LastUpdate": 1796859860,
     "Changelog": "1.8.17.7：修复游戏原生恶名精英气息文案识别，兼容“感觉到了”与“感受到了”及不同结尾标点；新增 Sonar 出货与进图排点联动，检测到本服本地图本分线原生气息后自动抑制排点提示，保留手动排点入口，并按 CD 轮次重新判定。",
-    "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-brand.png"
+    "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
