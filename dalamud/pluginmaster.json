@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.8.17.0",
+    "AssemblyVersion": "1.8.17.1",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.17.0/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.17.0/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.17.0/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.17.1/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.17.1/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.17.1/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1796850535,
-    "Changelog": "1.8.17：新增独立指令与宏页面、聊天传送/排点/关注链接、ET 多预设及最后10秒 SE 提醒、悬浮关注管理与表格模式、同服归类及版本权重、排点传送寻路、小队原生宏复制，以及兼容 Lifestream 的都市传送网。",
+    "LastUpdate": 1796851498,
+    "Changelog": "1.8.17.1：小队快捷操作改为直接提交游戏原生离队与解散指令，解散仅队长可用并增加二次确认；速览筛选工具栏支持折叠并记忆状态，保留原有筛选和列表功能。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-brand.png"
   }
 ]
