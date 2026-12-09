@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.8.14.0",
+    "AssemblyVersion": "1.8.15.0",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.14.0/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.14.0/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.14.0/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.15.0/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.15.0/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.15.0/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1796843118,
-    "Changelog": "Fusion 1.8.14\n\n- 优化插件空闲状态资源占用。\n- 优化地图资源缓存及释放机制。\n- 完善排点轮次及跨服务器数据隔离。\n- 完善 ET 时间识别与倒计时逻辑。\n- 完善等待点距离及路径安全判断。\n- 优化 UI 异常保护机制。",
+    "LastUpdate": 1796847059,
+    "Changelog": "1.8.15：速览点击区域调整；聊天摘要与同轮次排点链接；背景透明度和收藏入口；等待点备选方向。Windows CI 通过，游戏实测待确认。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-brand.png"
   }
 ]
