@@ -22,7 +22,7 @@
     "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.15.0/AetherGameBridge.zip",
     "IsTestingExclusive": false,
     "LastUpdate": 1796847059,
-    "Changelog": "1.8.15：速览点击区域调整；聊天摘要与同轮次排点链接；背景透明度和收藏入口；等待点备选方向。Windows CI 通过，游戏实测待确认。",
+    "Changelog": "1.8.15：速览点击区域调整；聊天摘要与同轮次排点链接；背景透明度和收藏入口；等待点备选方向。Windows CI 通过，",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-brand.png"
   }
 ]
