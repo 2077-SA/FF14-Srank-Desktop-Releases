@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.8.18.10",
+    "AssemblyVersion": "1.9.0.0",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.18.10/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.18.10/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.18.10/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.0/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.0/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.0/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1796923925,
-    "Changelog": "1.8.18.10：新增随机12只S怪的CD紧急接管专项实验、模拟突然故障及真实Bear故障监听；新增独立Bear基线与击杀、进闸、窗口结束时间及维护轮次比对；支持首次CD即时展示、冲突隔离、旧快照保护及接管耗时报告。",
+    "LastUpdate": 1796925349,
+    "Changelog": "1.9.0.0：新增智能双源、Bear独立与Nest独立三种数据源模式；接入按大区隔离的CD灾备接管及双确认恢复；新增Nest独立缓存、来源标识、模式记忆与监控列表Nest辅助排点入口；保留已验收的Bear与Nest核心算法。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
