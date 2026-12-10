@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.8.18.0",
+    "AssemblyVersion": "1.8.18.1",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.18.0/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.18.0/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.18.0/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.18.1/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.18.1/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.18.1/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1796876778,
-    "Changelog": "1.8.18.0：精细化 S 怪速览悬浮窗：独立折叠分组、统一间距与按钮布局、限制窗口高度并支持滚动；常用传送点与都市传送收藏增加轻量蓝色水晶图标；新增独立全部传送点速览，复用原有传送目录、筛选、收藏、确认及战后预设，主窗与悬浮窗共享同一传送状态。13 个国宝级保护文件哈希全部一致；47 只 S 怪938个静态点位和4只动态样本现网回归通过。",
+    "LastUpdate": 1796877487,
+    "Changelog": "1.8.18.1：将预计等待位置的聊天坐标改为游戏原生可点击地图链接，点击可打开对应地图，保留等待距离与飞行状态提示。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
