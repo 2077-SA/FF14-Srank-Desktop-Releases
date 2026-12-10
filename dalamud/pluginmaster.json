@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.8.18.4",
+    "AssemblyVersion": "1.8.18.5",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.18.4/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.18.4/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.18.4/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.18.5/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.18.5/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.18.5/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1796913872,
-    "Changelog": "1.8.18.4：新增默认关闭的独立 Nest 灾备实验室，支持三只 S 怪模拟接管、双源故障快照保留、模拟恢复及本地默语实验报告。正式 Bear 排点核心保持不变；完整动态排点、出货推送与原生寻路接管仍未验收。",
+    "LastUpdate": 1796915035,
+    "Changelog": "1.8.18.5：新增三张独立动态排点比对地图；支持按服务器、怪物及分线查询 Nest 当前轮次、排除证据和预选点位；新增原有编号匹配、异常坐标隔离、地图着色及本地默语比对报告。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
