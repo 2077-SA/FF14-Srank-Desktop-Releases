@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.8.18.6",
+    "AssemblyVersion": "1.8.18.8",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.18.6/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.18.6/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.18.6/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.18.8/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.18.8/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.18.8/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1796918711,
-    "Changelog": "1.8.18.6：新增独立 A/B 怪辅助排点引擎及历史分页、实时上报读取；修复动态点位聚类、上次 S 怪死亡点排除及剩余候选计算；增加双重轮次核验、完整编号校验、排除证据来源和时间；修复实验窗口旧请求串入。",
+    "LastUpdate": 1796920484,
+    "Changelog": "1.8.18.8：新增2.0–7.0各随机2只、共12只S怪的隔离灾备演练；支持四大区分层抽样、随机种子复现、模拟主源故障自动接管、持续故障自动刷新、双源断线旧快照保护、拒绝旧主源轮次及双确认恢复；实验报告新增逐项✓/✗和逐点编号。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
