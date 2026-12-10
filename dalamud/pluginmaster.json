@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.8.18.9",
+    "AssemblyVersion": "1.8.18.10",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.18.9/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.18.9/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.18.9/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.18.10/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.18.10/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.18.10/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1796921749,
-    "Changelog": "1.8.18.9：修复实验组公共数据读取异常，按目标地图独立校验并隔离无关异常数据；统一手动排点与灾备接管读取，新增失败自动重试、具体接口及阶段诊断、本地默语诊断报告；加强地图切换请求隔离及结果完整性校验。",
+    "LastUpdate": 1796923925,
+    "Changelog": "1.8.18.10：新增随机12只S怪的CD紧急接管专项实验、模拟突然故障及真实Bear故障监听；新增独立Bear基线与击杀、进闸、窗口结束时间及维护轮次比对；支持首次CD即时展示、冲突隔离、旧快照保护及接管耗时报告。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
