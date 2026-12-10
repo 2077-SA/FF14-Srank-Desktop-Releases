@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.8.17.13",
+    "AssemblyVersion": "1.8.18.0",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.17.13/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.17.13/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.17.13/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.18.0/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.18.0/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.18.0/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1796873101,
-    "Changelog": "1.8.17.13：融合 Bear 双接口逐点排点状态，修复红绿反转与候选点读取不全；通过完整静态编号、坐标、DisplayPoints 与当前轮次时间交叉校验；红色认证排除、黄色普通排除、绿色剩余候选、灰色未核实；补集推定默认关闭，仅供参考且不影响寻路；地图、列表、聊天与历史联动。现网静态47只共938点校验通过，4只样本44个有效点位完整覆盖且无冲突。",
+    "LastUpdate": 1796876778,
+    "Changelog": "1.8.18.0：精细化 S 怪速览悬浮窗：独立折叠分组、统一间距与按钮布局、限制窗口高度并支持滚动；常用传送点与都市传送收藏增加轻量蓝色水晶图标；新增独立全部传送点速览，复用原有传送目录、筛选、收藏、确认及战后预设，主窗与悬浮窗共享同一传送状态。13 个国宝级保护文件哈希全部一致；47 只 S 怪938个静态点位和4只动态样本现网回归通过。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
