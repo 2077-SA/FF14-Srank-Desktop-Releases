@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.8.17.8",
+    "AssemblyVersion": "1.8.17.9",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.17.8/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.17.8/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.17.8/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.17.9/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.17.9/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.17.9/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1796863414,
-    "Changelog": "1.8.17.8：修复多词 S 怪名称导致的 Sonar 快捷追踪按钮缺失；新增独立交互点位图，支持游戏原生地图、插旗与选点寻路；新增可选 Bear 四大区匿名只读实时直连，60秒长轮询及退避重连，联动出货提醒与 CD 校准；新增 Bear 排点查询、静态点位校验及红绿灰三态显示。远程排点暂仅用于显示，保留本地排除与寻路规则。",
+    "LastUpdate": 1796864537,
+    "Changelog": "1.8.17.9：修复 Bear 手动排点读取入口隐藏与原生地图身份校验问题；地图分线新增上一线、下一线与下拉选择；新增全图和局部缩放切换，共用游戏原生地图纹理；新增本机历史排点批次回顾，按服务器、怪物、分线及 CD 轮次隔离，保留最近30天、最多5000条记录。历史模式只读。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
