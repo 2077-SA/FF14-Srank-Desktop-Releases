@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.8.17.10",
+    "AssemblyVersion": "1.8.17.11",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.17.10/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.17.10/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.17.10/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.17.11/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.17.11/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.8.17.11/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1796865438,
-    "Changelog": "1.8.17.10：统一 Bear 排点地图、详细列表与剩余数量的状态判定；已排除点自动标红、勾选并默认隐藏，认证剩余点标绿，未核实点标灰；手动获取排点时在本地聊天频道反馈读取结果、点位编号、三态数量及失败原因；自动刷新不重复刷屏，远程标注与本地排除记录独立保存。",
+    "LastUpdate": 1796867182,
+    "Changelog": "1.8.17.11：批量修复26只 S 怪因完整静态点位与有效候选数量不同导致 Bear 排点查询被拒绝的问题；完整校验47只 S 怪共938个点位，保留804个有效候选与134个静态预排除点；融合 DisplayPoints 与完整编号、坐标交叉校验，兼容缺失字段并拒绝冲突数据；地图以红色三角形显示静态预排除点，不参与寻路；保留排点状态同步、自动隐藏与聊天反馈。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
