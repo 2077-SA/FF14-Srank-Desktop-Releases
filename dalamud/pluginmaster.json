@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.9.0.15",
+    "AssemblyVersion": "1.9.0.16",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.15/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.15/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.15/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.16/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.16/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.16/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1796999290,
-    "Changelog": "1.9.0.15：新增进图自动识别S怪坐标、原生地图链接及房间目击共享；扩展ET时间识别，新增自定义格式库与本地样本诊断；小队按钮随组队状态自动放大，解散小队一键提交；优化农怪预计完成时间、施工开始及结束记录；加快联机同步，改进计数校验，当前施工页同步房间进度及效率；出货时显示个人有效施工贡献占比与随机MVP彩蛋，历史补录独立统计。联机协议升级，参与者需统一更新。",
+    "LastUpdate": 1797000178,
+    "Changelog": "1.9.0.16：新增天气、月相及定时采集前置满足时的预计S怪窗口进度；按服务器、分线与当前CD轮次独立推算，在监控室及施工助手展示预计百分比、有效前置时间及超出强制窗口提示。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
