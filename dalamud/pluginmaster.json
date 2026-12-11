@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.9.1.0",
+    "AssemblyVersion": "1.9.1.1",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.0/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.0/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.0/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.1/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.1/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.1/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797019700,
-    "Changelog": "1.9.1.0：新增游戏内赛博朋克风格四阶段新手引导；首次安装或首次升级至1.9.1自动展示插件依赖检查，读取卫月现有安装状态和可用仓库清单，支持自动刷新及跳转安装器；新增设置页的新手教程与插件依赖管理入口，完成或跳过后记录引导状态。",
+    "LastUpdate": 1797022924,
+    "Changelog": "1.9.1.1：新增默语样式设置，支持经典蓝色 [Fusion] 与原生方块字母 FS 简洁样式自由切换；自动保存选择，提供测试默语，保留时间戳、正文及原有快捷链接。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
