@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.9.0.8",
+    "AssemblyVersion": "1.9.0.9",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.8/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.8/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.8/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.9/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.9/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.9/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1796985058,
-    "Changelog": "1.9.0.8：精简进图默语配色；新增本地气息出货判定及候选点播报停止；施工助手新增实验性单次/定时丢弃、精确堆叠与白名单保护、Artisan 单次制作联动、GatherBuddy Reborn 与 vnavmesh 依赖检测及采集目标提示。自动操作默认关闭，尚未进行游戏内验证；GBR 暂不自动启动采集。",
+    "LastUpdate": 1796986184,
+    "Changelog": "1.9.0.9：施工助手新增四大区服务器分组和2.0–7.0 S怪版本筛选；支持读取当前地图及多服务器候选点位，复用原有排点接口，区分当前轮次与历史快照；候选坐标支持原生地图、前往及复制；新增指定配方制作笔记、采集笔记及GBR快捷入口；Artisan新增职业与材料检查和可选自动制作；优化候选快照过期与跨轮次保护。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
