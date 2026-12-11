@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.9.0.20",
+    "AssemblyVersion": "1.9.0.21",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.20/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.20/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.20/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.21/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.21/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.21/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797009643,
-    "Changelog": "1.9.0.20：修复所有丢弃施工材料的库存预览，未进闸也显示实际数量；支持当前角色会话一次授权、进闸自动执行、精确分堆及丢弃，增加执行状态提示和结果不明时的停止保护。",
+    "LastUpdate": 1797010617,
+    "Changelog": "1.9.0.21：自动丢弃循环间隔最低30秒，按背包可用材料计算本轮次数上限并显示剩余次数和倒计时；新增丢弃、采集、制作分类操作明细，记录本机日志中的时间、物品、数量及服务器，无法核实的数量显示未确认。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
