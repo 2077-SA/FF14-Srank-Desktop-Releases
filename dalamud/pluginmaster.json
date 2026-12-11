@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.9.0.18",
+    "AssemblyVersion": "1.9.0.19",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.18/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.18/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.18/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.19/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.19/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.19/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797003662,
-    "Changelog": "1.9.0.18：新增Sonar SS本体出货及死亡播报，支持5.0至7.0 SS本体、出货弹窗、原生地图及智能寻路；忽略SS小怪，按服务器、地图和分线校验及去重，死亡或过期时停止后续追踪。",
+    "LastUpdate": 1797007565,
+    "Changelog": "1.9.0.19：新增联机房间成员实时服务器、地图与分线显示，以及一键跨服前往队友地图；支持同图检测、离线及位置变化失效保护，地图级信息复用房间心跳，不共享精确坐标。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
