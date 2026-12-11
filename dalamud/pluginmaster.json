@@ -19,10 +19,12 @@
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
     "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.10/AetherGameBridge.zip",
     "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.10/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.10/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.11/AetherGameBridge.zip",
     "IsTestingExclusive": false,
     "LastUpdate": 1796987476,
     "Changelog": "1.9.0.10：重构施工助手服务器与S怪选择界面，大区、小区、版本及S怪横向排列，支持自适应换行和选中高亮；新增Sonar智能排车，按7.0、6.0、5.0优先级自动排序，显示同服待确认目标、首次收到出货报告的时长，支持重复播报去重、死亡移除及10分钟过期；候选坐标可直接打开原生地图，支持一键前往推荐目标；优化同服统计和停止追踪入口。",
-    "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
+    "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png",
+    "TestingAssemblyVersion": "1.9.0.11",
+    "TestingDalamudApiLevel": 15
   }
 ]
