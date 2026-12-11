@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.9.0.22",
+    "AssemblyVersion": "1.9.0.23",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.22/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.22/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.22/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.23/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.23/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.23/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797012129,
-    "Changelog": "1.9.0.22：施工操作独立为二级窗口，简化自动丢弃界面；运行中调整丢弃间隔不再撤销授权，倒计时动态更新；新增停止本轮与停止全部自动丢弃按钮，停止本轮保留授权及历史记录，已提交操作等待确认，避免重复丢弃。",
+    "LastUpdate": 1797012976,
+    "Changelog": "1.9.0.23：修复自动丢弃暂停后无法在同一轮重新启动的问题；新增重新启动本轮按钮，保留授权、执行记录及已确认次数，恢复时重新核验库存和间隔；未确认的原生操作仍禁止重复提交。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
