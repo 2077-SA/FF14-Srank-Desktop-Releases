@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.9.0.6",
+    "AssemblyVersion": "1.9.0.7",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.6/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.6/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.6/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.7/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.7/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.7/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1796978718,
-    "Changelog": "1.9.0.6：修复小怪击杀自动计数及监听状态；扩展聊天ET时间格式兼容；新增小异亚10只达标气息核验；新增喊话本地及服务器识别、一键前往；施工助手新增历史剩余候选坐标、多服务器筛选及点击打开原生地图。",
+    "LastUpdate": 1796981734,
+    "Changelog": "1.9.0.7：施工助手新增当前地图S怪进闸倒计时、本地进闸时间、进度与预计强制时间；进图后仅发送一次状态默语，修复重复打开施工助手刷屏；精简聊天提示，核验后发送当前有效候选坐标；防止延迟提示跨冷却轮次。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
