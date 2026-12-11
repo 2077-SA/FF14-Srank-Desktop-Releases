@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.9.0.12",
+    "AssemblyVersion": "1.9.0.13",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.12/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.12/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.12/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.13/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.13/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.13/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1796990564,
-    "Changelog": "1.9.0.12：施工助手新增内置同机双号与局域网联机，无需额外中转程序；支持选择内网地址、完整邀请信息、TLS 加密及证书指纹校验；修复命名管道响应截断与 Windows TLS 握手，优化连接诊断、退出房间清理及后台网卡读取。",
+    "LastUpdate": 1796992647,
+    "Changelog": "1.9.0.13：施工助手联机升级为全国服持续房间；跨服务器、地图、分线和CD轮次时保留房间，按独立施工任务同步农怪、采集、丢弃与HQ制作；自动显示游戏角色名、当前服务器、施工目标及贡献；单只S怪出货后保留其他任务。升级联机协议，参与者需统一更新。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
