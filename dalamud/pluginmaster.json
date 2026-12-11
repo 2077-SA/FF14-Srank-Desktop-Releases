@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.9.0.9",
+    "AssemblyVersion": "1.9.0.10",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.9/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.9/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.9/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.10/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.10/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.10/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1796986184,
-    "Changelog": "1.9.0.9：施工助手新增四大区服务器分组和2.0–7.0 S怪版本筛选；支持读取当前地图及多服务器候选点位，复用原有排点接口，区分当前轮次与历史快照；候选坐标支持原生地图、前往及复制；新增指定配方制作笔记、采集笔记及GBR快捷入口；Artisan新增职业与材料检查和可选自动制作；优化候选快照过期与跨轮次保护。",
+    "LastUpdate": 1796987476,
+    "Changelog": "1.9.0.10：重构施工助手服务器与S怪选择界面，大区、小区、版本及S怪横向排列，支持自适应换行和选中高亮；新增Sonar智能排车，按7.0、6.0、5.0优先级自动排序，显示同服待确认目标、首次收到出货报告的时长，支持重复播报去重、死亡移除及10分钟过期；候选坐标可直接打开原生地图，支持一键前往推荐目标；优化同服统计和停止追踪入口。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
