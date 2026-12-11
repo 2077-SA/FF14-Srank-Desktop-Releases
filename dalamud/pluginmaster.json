@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.9.0.10",
+    "AssemblyVersion": "1.9.0.11",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,14 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.10/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.10/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.11/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.11/AetherGameBridge.zip",
     "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.11/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1796987476,
-    "Changelog": "1.9.0.10：重构施工助手服务器与S怪选择界面，大区、小区、版本及S怪横向排列，支持自适应换行和选中高亮；新增Sonar智能排车，按7.0、6.0、5.0优先级自动排序，显示同服待确认目标、首次收到出货报告的时长，支持重复播报去重、死亡移除及10分钟过期；候选坐标可直接打开原生地图，支持一键前往推荐目标；优化同服统计和停止追踪入口。",
-    "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png",
-    "TestingAssemblyVersion": "1.9.0.11",
-    "TestingDalamudApiLevel": 15
+    "LastUpdate": 1796989036,
+    "Changelog": "1.9.0.11：施工助手新增 Fusion Link 联机触发实验入口，仅沉思之物；支持邀请码房间、2–8人有效击杀计数同步、去重、断线重试及气息停止。默认关闭。本机双号测试需下载 FusionLinkRelay-win-x64.zip 并启动本机中转；尚无公网服务，也尚未游戏内双号验证。",
+    "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
