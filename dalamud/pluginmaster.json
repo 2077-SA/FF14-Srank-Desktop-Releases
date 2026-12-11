@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.9.0.13",
+    "AssemblyVersion": "1.9.0.14",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.13/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.13/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.13/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.14/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.14/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.14/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1796992647,
-    "Changelog": "1.9.0.13：施工助手联机升级为全国服持续房间；跨服务器、地图、分线和CD轮次时保留房间，按独立施工任务同步农怪、采集、丢弃与HQ制作；自动显示游戏角色名、当前服务器、施工目标及贡献；单只S怪出货后保留其他任务。升级联机协议，参与者需统一更新。",
+    "LastUpdate": 1796993580,
+    "Changelog": "1.9.0.14：联机施工新增一键同步已完成施工数量至房间，覆盖击杀、采集、丢弃和HQ制作，按当前施工轮次补足差额，防止重复累计，不覆盖本地记录；修复房间内S怪和施工目标英文显示，统一中文词库。联机协议升级，参与者需统一更新。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
