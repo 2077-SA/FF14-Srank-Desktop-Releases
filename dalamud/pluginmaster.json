@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.9.1.1",
+    "AssemblyVersion": "1.9.1.2",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.1/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.1/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.1/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.2/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.2/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.2/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797022924,
-    "Changelog": "1.9.1.1：新增默语样式设置，支持经典蓝色 [Fusion] 与原生方块字母 FS 简洁样式自由切换；自动保存选择，提供测试默语，保留时间戳、正文及原有快捷链接。",
+    "LastUpdate": 1797024416,
+    "Changelog": "1.9.1.2：新增本地喊话识别与智能跟车，提取服务器及原生地图坐标，联动 ET 预约、跨服授权、最近水晶及寻路；快捷入口支持自定义显示并保存，默认精简；设置页整合为五类，简化说明及折叠高级选项。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
