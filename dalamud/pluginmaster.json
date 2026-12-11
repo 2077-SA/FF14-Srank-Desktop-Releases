@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.9.0.4",
+    "AssemblyVersion": "1.9.0.5",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.4/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.4/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.4/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.5/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.5/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.0.5/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1796972338,
-    "Changelog": "1.9.0.4：重构本地施工助手，新增独立原生击杀、采集制作、丢弃及在场检测实验开关；优化小异亚探测、施工计数隔离与死亡归档；死亡播报不再追加地图及路线按钮，改为显示S怪名称→已死亡；恢复插件显示名称为FF14 Srank Fusion。",
+    "LastUpdate": 1796974803,
+    "Changelog": "1.9.0.5：重构本地施工助手UI，新增击杀明细、施工总进度及预计完成时间；新增进闸状态校验、击杀与采集达标自动气息核验及结果默语；完善施工成功失败记录及丢弃数量；死亡播报新增服务器与死亡时间（收到播报的近似时间）；速览收起后保留ET预约倒计时。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
