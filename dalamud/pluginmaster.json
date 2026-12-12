@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.9.1.13",
+    "AssemblyVersion": "1.9.1.14",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.13/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.13/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.13/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.14/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.14/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.14/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797088648,
-    "Changelog": "1.9.1.13：优化所有丢弃类S怪库存识别、分堆及到图自动执行；修复采集达标后原生采集面板关闭及返回衔接；新增农怪自动切换机工士、AE优先与RSR备用；新增173个固定农怪巡查点、分区路线及目标定位优化；优化击杀后脱战与起飞衔接；优化宠物精确踩点及多候选点巡回；修复预设任务异常中断、寻路失败及计数恢复。",
+    "LastUpdate": 1797090918,
+    "Changelog": "1.9.1.14：移植 LuckyStar 农怪控制器与原始巡查路线；优化宠物坐骑召唤持续重试与起飞确认；优化多线预设核验、返回主城及跨服交接；新增独立预设目标窗口和阶段耗时日志。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
