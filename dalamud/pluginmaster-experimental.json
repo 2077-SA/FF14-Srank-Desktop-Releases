@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.9.1.17",
+    "AssemblyVersion": "1.9.1.21",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.17-experimental/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.17-experimental/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.17-experimental/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.21-experimental/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.21-experimental/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.21-experimental/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797093836,
-    "Changelog": "1.9.1.17 Experimental：追踪助手显示本圈全部候选点及坐标，已确认巡回点打勾，未巡回点保持原样；细化预设数据异常提示；保留宠物飞行及农怪执行逻辑。",
+    "LastUpdate": 1797095485,
+    "Changelog": "1.9.1.21 Experimental：新增预设目标及整项任务结束默语；优化农怪击杀后坐骑衔接；支持删除预设目标；新增巡回寻路容错、空中重启落地恢复和完整巡回未触发后返回主城。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
