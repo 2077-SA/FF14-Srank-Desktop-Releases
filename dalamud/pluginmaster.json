@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.9.1.11",
+    "AssemblyVersion": "1.9.1.12",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.11/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.11/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.11/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.12/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.12/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.12/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797084082,
-    "Changelog": "1.9.1.11：优化一次性风险授权及单次丢弃流程；新增监控室S怪预选、大区及服务器筛选、进闸与前置条件核验、四种预设触发模式和任务启动默语；加入动态分线检测及Lifestream联动、任务暂停与停止入口、施工失败后主城返回逻辑；补齐采集和制作操作明细，区分测试记录。",
+    "LastUpdate": 1797085669,
+    "Changelog": "1.9.1.12：新增2.0–7.0版本多选及动态冷却/进闸百分比；新增可手动启用的全面实验模式，解除插件进闸及时间前置限制并隔离实验记录；新增预设施工自动跨服、地图传送和阶段默语；新增候选触发点等待设置，截止时间不超过预计强制后10分钟；预设启动后持续监听系统气息，每2–5秒核验当前地图、分线及轮次，成功后停止当前施工并记录。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
