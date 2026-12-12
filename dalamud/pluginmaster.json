@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.9.1.3",
+    "AssemblyVersion": "1.9.1.6",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.3/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.3/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.3/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.6/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.6/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.6/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797065642,
-    "Changelog": "1.9.1.3：主监控室改为右键 S 怪名称，独立选择关注/取消关注、发送相关信息及排点；移除关注与操作列，加宽天气/前置预览；Nest 排点支持悬停查看点位及点击发送本地默语；同步更新新手教程。",
+    "LastUpdate": 1797068024,
+    "Changelog": "1.9.1.6：精简 Bear/Nest 点位图，将低频操作与详细信息折叠；核验有效期延长至5分钟并显示倒计时；未进闸时进图自动读取已核验候选点位，每行单独显示原生坐标及寻路入口；新增10分钟采集与制作临时测试模式，独立计数及单次 Artisan 制作测试；同步更新新手教程。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
