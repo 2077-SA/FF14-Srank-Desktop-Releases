@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.9.1.8",
+    "AssemblyVersion": "1.9.1.9",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.8/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.8/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.8/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.9/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.9/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.9/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797070462,
-    "Changelog": "1.9.1.8：聊天普通传送、S怪传送及喊话一键前往链接有效期延长至30分钟；最近传送点全国服通用，跨服后按当前服务器与实时费用执行；扩大链接缓存容量，保留指定服务器追踪与候选点位轮次校验；同步更新新手教程。",
+    "LastUpdate": 1797075004,
+    "Changelog": "1.9.1.9：新增S怪本地出生历史档案与历史进度预估；同服同图同分线同轮次重复进图默认5分钟完全静默，支持自定义间隔；修复烹调师切换及Artisan制作联动，增加落地后下坐骑、套装指令兜底及HQ数量检测；临时调试模式解除进闸、次数、时长及出货限制，保留正式计数隔离与单任务保护。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
