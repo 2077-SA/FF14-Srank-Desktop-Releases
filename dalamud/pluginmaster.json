@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.9.1.6",
+    "AssemblyVersion": "1.9.1.7",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.6/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.6/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.6/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.7/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.7/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.7/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797068024,
-    "Changelog": "1.9.1.6：精简 Bear/Nest 点位图，将低频操作与详细信息折叠；核验有效期延长至5分钟并显示倒计时；未进闸时进图自动读取已核验候选点位，每行单独显示原生坐标及寻路入口；新增10分钟采集与制作临时测试模式，独立计数及单次 Artisan 制作测试；同步更新新手教程。",
+    "LastUpdate": 1797068629,
+    "Changelog": "1.9.1.7：新增进图即时核验提示；内置43条本地趣味提示语，按核验开始、成功、无候选、失败、超时及气息检测场景随机选择；保留原有点位核验及寻路逻辑，避免重复播报。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
