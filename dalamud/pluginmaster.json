@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.9.1.10",
+    "AssemblyVersion": "1.9.1.11",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.10/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.10/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.10/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.11/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.11/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.11/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797081124,
-    "Changelog": "1.9.1.10：新增当前轮次风险授权与一键停止；新增长线施工预设及候选点定点/巡回模式；重复间隔支持15秒至24小时，气息核验支持2至5秒；新增矮人棉采集及特定农怪辅助；修复施工范围类型错误与候选点变量冲突。",
+    "LastUpdate": 1797084082,
+    "Changelog": "1.9.1.11：优化一次性风险授权及单次丢弃流程；新增监控室S怪预选、大区及服务器筛选、进闸与前置条件核验、四种预设触发模式和任务启动默语；加入动态分线检测及Lifestream联动、任务暂停与停止入口、施工失败后主城返回逻辑；补齐采集和制作操作明细，区分测试记录。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
