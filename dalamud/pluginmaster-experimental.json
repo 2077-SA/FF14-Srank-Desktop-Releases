@@ -2,7 +2,7 @@
   "Author": "Aether",
   "Name": "FF14 Srank Fusion",
   "InternalName": "AetherGameBridge",
-  "AssemblyVersion": "1.9.1.22",
+  "AssemblyVersion": "1.10.0.0",
   "DalamudApiLevel": 15,
   "ApplicableVersion": "2026.11.25.0000.0000",
   "MinimumDalamudVersion": "15.0.4.2",
@@ -16,11 +16,11 @@
     "GameBridge"
   ],
   "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-  "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.22-experimental/AetherGameBridge.zip",
-  "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.22-experimental/AetherGameBridge.zip",
-  "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.9.1.22-experimental/AetherGameBridge.zip",
+  "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.0-experimental/AetherGameBridge.zip",
+  "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.0-experimental/AetherGameBridge.zip",
+  "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.0-experimental/AetherGameBridge.zip",
   "IsTestingExclusive": false,
-  "LastUpdate": 1797099425,
-  "Changelog": "1.9.1.22 Experimental：修复非宠物巡逻地面投影，采用独立有界回退；该修复尚未在真实客户端实测。",
+  "LastUpdate": 1797102421,
+  "Changelog": "1.10.0 Experimental：版本号晋升至 1.10.0.0；功能基线沿用非宠物巡逻地面投影有界回退。发布方声明真实客户端测试通过；本流程未独立复核。",
   "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
 }
