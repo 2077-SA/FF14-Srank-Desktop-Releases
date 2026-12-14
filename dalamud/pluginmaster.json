@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.10.0.42",
+    "AssemblyVersion": "1.10.0.43",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.42/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.42/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.42/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.43/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.43/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.43/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797276081,
-    "Changelog": "1.10.0.42：修正 S / SS 聊天规划前往按钮的报告 ID 绑定与失败提示；智能路线取消固定500m门槛并根据已观察的传送耗时调整估算；水晶或目标资料异常、传送超预算时停止静默长距离飞行；长线站点和巡回增加逐段路线建议，推荐传送时暂停并保留预设，手动传送后重新启动。",
+    "LastUpdate": 1797277299,
+    "Changelog": "1.10.0.43：复用卫月商店官方 Fusion 图标作为悬浮入口，默认48像素无背景；支持点击展开、拖动、位置锁定、右键调整大小和透明度、未读出货边缘提示及配置保存；保留旧版入口与原有速览功能。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
