@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.10.0.47",
+    "AssemblyVersion": "1.10.0.51",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.47/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.47/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.47/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.51/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.51/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.51/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797281832,
-    "Changelog": "1.10.0.47：5.0–7.0 智能排车新增 Sonar 播报顺序、手动调整、已确认与预备双车序；授权后通过统一追踪模块接力，等待当前站死亡、脱战及2.5秒 SS 检测；支持 SS 优先保护及独立授权退队。",
+    "LastUpdate": 1797284817,
+    "Changelog": "1.10.0.51：新增任务中心、冲突原因及空闲后重试；5.0–7.0 Sonar 出货名单与规划链接保留40分钟，更新后恢复有效缓存，死亡立即失效；手动挡、单只自动入队、多只待选；明确 ET 自动导入，授权后同站下坐骑及 BMR/RSR/AE 联动；SS 检测缩短至1.5秒，独立授权解散或离队。AE/BMR 停止状态无法回读时需人工核验。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
