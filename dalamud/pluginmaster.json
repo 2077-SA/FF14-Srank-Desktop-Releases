@@ -1,18 +1,21 @@
 [
   {
     "Author": "Aether",
-    "Name": "P416",
+    "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
     "AssemblyVersion": "1.10.0.30",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
-    "Description": "个人使用的观测、记录与提醒工作台。",
-    "Punchline": "个人辅助工作台",
+    "Description": "全国服 S 怪监控、原生地图排点、跨界传送、智能追踪、快捷返回原服及桌面联动。",
+    "Punchline": "全国服狩猎监控与快捷传送",
     "LoadRequiredState": 1,
     "AcceptsFeedback": false,
     "IsHide": false,
-    "Tags": [],
+    "Tags": [
+      "Aether",
+      "GameBridge"
+    ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
     "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.30/AetherGameBridge.zip",
     "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.30/AetherGameBridge.zip",
