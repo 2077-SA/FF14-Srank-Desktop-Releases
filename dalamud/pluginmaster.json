@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.10.0.39",
+    "AssemblyVersion": "1.10.0.41",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.39/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.39/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.39/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.41/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.41/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.41/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797265254,
-    "Changelog": "1.10.0.39：本机目击聊天播报增加 VN 寻路入口；新增统一与分版本等待距离（2.0–4.0、5.0、6.0、7.0），独立保存；游戏内出货弹窗升级后默认关闭一次，支持手动重新开启并保存。",
+    "LastUpdate": 1797268854,
+    "Changelog": "1.10.0.41：整合 .40 与 .41：按当前轮次筛选有效候选点，新增独立天气倒计时、天气持续和结束时间，天气怪默认驻留8秒；修正地图标记组及水晶完整性校验，同图追踪与连续排点逐段比较直达和传送接驳，新增路线策略、传送建议及手动选择保底。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
