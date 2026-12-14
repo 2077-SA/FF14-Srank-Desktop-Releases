@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.10.0.51",
+    "AssemblyVersion": "1.10.0.52",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.51/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.51/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.51/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.52/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.52/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.52/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797284817,
-    "Changelog": "1.10.0.51：新增任务中心、冲突原因及空闲后重试；5.0–7.0 Sonar 出货名单与规划链接保留40分钟，更新后恢复有效缓存，死亡立即失效；手动挡、单只自动入队、多只待选；明确 ET 自动导入，授权后同站下坐骑及 BMR/RSR/AE 联动；SS 检测缩短至1.5秒，独立授权解散或离队。AE/BMR 停止状态无法回读时需人工核验。",
+    "LastUpdate": 1797287158,
+    "Changelog": "1.10.0.52：智能排车独立窗口，新增紧凑速览，显示下一站大区、服务器、地图、坐标及剩余已确认和待选数量；支持一键展开编辑，切换窗口不改变车序或任务授权。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
