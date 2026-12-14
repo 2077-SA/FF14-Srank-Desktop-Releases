@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.10.0.41",
+    "AssemblyVersion": "1.10.0.42",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.41/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.41/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.41/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.42/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.42/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.42/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797268854,
-    "Changelog": "1.10.0.41：整合 .40 与 .41：按当前轮次筛选有效候选点，新增独立天气倒计时、天气持续和结束时间，天气怪默认驻留8秒；修正地图标记组及水晶完整性校验，同图追踪与连续排点逐段比较直达和传送接驳，新增路线策略、传送建议及手动选择保底。",
+    "LastUpdate": 1797276081,
+    "Changelog": "1.10.0.42：修正 S / SS 聊天规划前往按钮的报告 ID 绑定与失败提示；智能路线取消固定500m门槛并根据已观察的传送耗时调整估算；水晶或目标资料异常、传送超预算时停止静默长距离飞行；长线站点和巡回增加逐段路线建议，推荐传送时暂停并保留预设，手动传送后重新启动。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
