@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.10.0.56",
+    "AssemblyVersion": "1.10.0.57",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.56/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.56/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.56/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.57/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.57/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.57/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797332673,
-    "Changelog": "1.10.0.56：合并智能排序、Sonar 顺序与手动挡为统一排车；保留出货刷新、搜索及候选推荐，已确认目标支持单只删除、上移、下移，当前站锁定；删除仅移出车序，原始出货仍可重新选择。",
+    "LastUpdate": 1797337863,
+    "Changelog": "1.10.0.57：预备车序新增四大区筛选与数量统计，同大区小服务器合并显示；缓存延长至50分钟，死亡播报通过内部身份、地图、坐标及时间校验后自动移除目标，保留防重放及当前站接力状态；新增默认折叠车序校验说明。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
