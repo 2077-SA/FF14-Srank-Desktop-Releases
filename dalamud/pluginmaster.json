@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.11.0.8",
+    "AssemblyVersion": "1.11.0.9",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.8/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.8/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.8/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.9/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.9/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.9/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797371954,
-    "Changelog": "- 强化 VN 地面投影及多层故障恢复机制。\n- 针对迷津、珂露西亚岛新增复杂地形专项适配。\n- 增加飞行高度备选及地面寻路兜底。\n- 优化 VN 接口异常、网格加载延迟及移动中断的恢复逻辑。\n- 强化路径终点与实际抵达位置校验。\n- 增加重点地图寻路故障诊断记录。",
+    "LastUpdate": 1797378407,
+    "Changelog": "- 新增主监控室进闸进度升序、降序。\n- 新增可自定义百分比阈值的本地默语提醒，支持单次与多次。\n- 默语显示服务器、地图、S怪名称、当前进度、预计强制时间和剩余窗口。\n- 默认85%单次提醒，支持设置保存及同轮去重。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
