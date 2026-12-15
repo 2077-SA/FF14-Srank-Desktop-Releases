@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.11.0.7",
+    "AssemblyVersion": "1.11.0.8",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.7/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.7/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.7/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.8/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.8/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.8/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797366609,
-    "Changelog": "- 新增 FS 默语前缀独立 RGB 色盘。\n- 支持实时颜色预览、应用及保存。\n- 支持恢复默认蓝色及发送测试默语。\n- 保留经典默语样式，正文及链接颜色不受影响。",
+    "LastUpdate": 1797371954,
+    "Changelog": "- 强化 VN 地面投影及多层故障恢复机制。\n- 针对迷津、珂露西亚岛新增复杂地形专项适配。\n- 增加飞行高度备选及地面寻路兜底。\n- 优化 VN 接口异常、网格加载延迟及移动中断的恢复逻辑。\n- 强化路径终点与实际抵达位置校验。\n- 增加重点地图寻路故障诊断记录。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
