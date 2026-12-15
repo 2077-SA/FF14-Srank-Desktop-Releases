@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.10.0.54",
+    "AssemblyVersion": "1.10.0.55",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.54/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.54/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.54/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.55/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.55/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.55/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797293056,
-    "Changelog": "1.10.0.54：施工巡回自动选择并提交同地图水晶传送，抵达后保留候选点、预设及计数，继续 VN 接驳；校验费用，结果未知时停止且不重复提交。ET 联动独立于排车，本地图气息核验后等待有效 ET 结束及目标开打满1秒，调用已安装插件的原生宏；脱战关闭 BossMod AI。",
+    "LastUpdate": 1797331189,
+    "Changelog": "1.10.0.55：站点及施工预设展示所有支持天气/前置目标的届时进闸进度；修正同地图 ET 预约关联、低空及地面坐骑下坐骑判断，保留 ET 到时及开战1秒限制，显示阻塞原因。新增站点手动选点挡与 /fusionettest 只读联动诊断入口。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
