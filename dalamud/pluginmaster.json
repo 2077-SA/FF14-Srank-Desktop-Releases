@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.11.0.3",
+    "AssemblyVersion": "1.11.0.4",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.3/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.3/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.3/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.4/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.4/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.4/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797357860,
-    "Changelog": "- 统一液态玻璃主监控、侧栏与表格的背景，减少不透明黑色遮挡。\n- 曜石黑、极地白、午夜蓝及钛金灰新增磨砂层次，保留原有配色。\n- 优化表格分隔、半透明行背景、圆角边缘及极地白文字对比度。",
+    "LastUpdate": 1797362605,
+    "Changelog": "- 新增宠物踩点地图进闸后自动弹窗。\n- 新增一键切换对应宠物及召唤结果核验。\n- 宠物弹窗适配全部五套磨砂皮肤。\n- 优化重复弹窗过滤、地图切换及出货后的自动关闭逻辑。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
