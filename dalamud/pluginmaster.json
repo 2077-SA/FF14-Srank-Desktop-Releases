@@ -22,7 +22,7 @@
     "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.2/AetherGameBridge.zip",
     "IsTestingExclusive": false,
     "LastUpdate": 1797356452,
-    "Changelog": "",
+    "Changelog": "- 优化进图自动气息校验及宠物达标瞬时判定。\n- 修复已检测到气息却判定未出货的问题。\n- 智能排车新增抵达位置核验，避免重复寻路。\n- 修复当前站目标死亡后无法自动接续下一站的问题。\n- 强化退队确认、失败补发与实际离队状态核验。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
