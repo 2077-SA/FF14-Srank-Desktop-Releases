@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.10.0.53",
+    "AssemblyVersion": "1.10.0.54",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.53/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.53/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.53/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.54/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.54/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.10.0.54/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797290097,
-    "Changelog": "1.10.0.53：ET 战斗联动新增红绿状态提示、本次登录一次授权跨站复用；检测本机已注册 RSR、AE、BossMod Reborn 指令，首选缺失时使用可用备用引擎；按国服宏修正 RSR Auto/Off、AE 主动选敌 on/off、BMR AI on/off，脱战及 SS 核验后停止自有联动。AE/BMR 停止状态无法回读时保留核验。",
+    "LastUpdate": 1797293056,
+    "Changelog": "1.10.0.54：施工巡回自动选择并提交同地图水晶传送，抵达后保留候选点、预设及计数，继续 VN 接驳；校验费用，结果未知时停止且不重复提交。ET 联动独立于排车，本地图气息核验后等待有效 ET 结束及目标开打满1秒，调用已安装插件的原生宏；脱战关闭 BossMod AI。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
