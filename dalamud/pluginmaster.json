@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.11.0.13",
+    "AssemblyVersion": "1.11.0.14",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.13/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.13/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.13/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.14/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.14/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.14/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797388402,
-    "Changelog": "- 已确认车序新增「已到达位置」按钮，手动确认后跳过站位、传送及寻路计算。\n- 核验当前服务器、地图、分线及目标有效性，停止所属追踪路线并等待死亡播报。\n- 支持未启动时指定当前站，其余站点顺序不变；保留死亡、脱战及 SS 接力保护。",
+    "LastUpdate": 1797391134,
+    "Changelog": "- 强化怪物狩猎招募板 ET 监听：三路解析、150ms 本地复核、短格式候选及超时后重新提示。\n- 主监控室 S 怪右键新增传送＋寻路，缺少唯一有效坐标时打开候选点选择。\n- 智能排车新增角色当前所在服务器显示。\n- 监控信息的传送链接改为仅传送，不再自动标旗；新增手动清除当前图标旗。\n- 跨界前置检测默认折叠，失败时显示排查建议，区分原生排队、加载和兼容引擎处理。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
