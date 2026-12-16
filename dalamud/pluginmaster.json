@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.11.0.10",
+    "AssemblyVersion": "1.11.0.11",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.10/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.10/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.10/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.11/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.11/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.11/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797380234,
-    "Changelog": "- 主监控室新增进度提醒快捷入口，直接显示已启用的百分比及提醒模式。\n- 收起表头后仍保留进度提醒入口。\n- 提醒与聊天页面直接展示进闸进度提醒，取消双层折叠。\n- 新增80%、85%、90%、95%、99%、100%快捷阈值，保留既有配置。",
+    "LastUpdate": 1797385901,
+    "Changelog": "- 重构智能排车界面，集中显示当前站、下一站、车序数量及接力状态。\n- 一次性战斗联动授权本地保存，支持撤销；解散小队仍独立授权。\n- 优化任务占用核验、未提交领取回滚及接力恢复。\n- 抵达预设位置后自动清理可确认归属的 VN 残留路线，150ms 复核，连续两次空闲确认。\n- 已核验死亡目标立即移出车序，优化死亡位置变化时的匹配并防止重复入队。\n- 保留脱战及 SS 安全核验，详细展示占用来源。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
