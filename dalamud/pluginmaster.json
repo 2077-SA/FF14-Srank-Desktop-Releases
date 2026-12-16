@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.11.0.19",
+    "AssemblyVersion": "1.11.0.20",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.19/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.19/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.19/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.20/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.20/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.20/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797446989,
-    "Changelog": "- 新增独立物品触发助手，支持单次、循环丢弃及指定车头预约；独立授权与库存核验，不启动施工。\n- 角色右键菜单新增临时车头和物品触发监听，支持本地 ET、秒数倒计时及取消预约。\n- 全部传送点右键主城水晶打开同组都市传送网，支持收藏和一键接驳。",
+    "LastUpdate": 1797448546,
+    "Changelog": "- 明确且唯一的 ET 紧凑时间（如 ET1920）后附感谢信息、地图链接时自动导入；纯数字、歧义、改期及冲突仍按原规则确认。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
