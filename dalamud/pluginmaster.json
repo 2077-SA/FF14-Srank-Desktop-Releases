@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.11.0.23",
+    "AssemblyVersion": "1.11.0.24",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.23/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.23/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.23/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.24/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.24/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.24/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797453600,
-    "Changelog": "- 新增 /fusionradar 原生聊天指令及 open、close、s、ss、all、local、help 子指令，支持游戏宏与仅本服筛选。\n- 出货雷达紧凑化：默认 350×285，单行表头，一行显示怪名、服务器和时间；筛选及外观收进弹出菜单，详情按需展开。\n- 修复指令回调编译错误，保留磨砂皮肤、出货监听和现有快捷操作。",
+    "LastUpdate": 1797455433,
+    "Changelog": "- 出货雷达单击怪名展开详情，双击规划前往，复用现有传送与 VN 寻路校验。\n- 优化 S / SS 等级、怪名、服务器与时间的对齐布局，增加交替行底色及本服高亮。\n- 确认死亡的目标灰色置底，默认保留300秒，支持30–3600秒自定义并自动保存；死亡目标禁止追踪。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
