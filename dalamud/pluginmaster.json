@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.11.0.26",
+    "AssemblyVersion": "1.11.0.27",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.26/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.26/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.26/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.27/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.27/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.27/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797456996,
-    "Changelog": "- 重构施工计数悬浮窗磨砂布局，四类模块独立配色、对齐计数及折叠，合计置顶。\n- 采集、农怪、丢弃、制作全部支持联机房间已确认计数，自动识别当前轮次，可切换本机累计或房间全部轮次。\n- 显示联机同步状态、房间开始时间及待同步条数，过期快照明确提示；房间总数不重复累加本机贡献。",
+    "LastUpdate": 1797457481,
+    "Changelog": "- 采集、制作、农怪、丢弃任务启动或首次有效施工计数时自动打开施工计数悬浮窗。\n- 同一任务手动关闭后不反复弹出；新任务或新轮次重新弹出，不抢占操作焦点。\n- 新增默认开启的施工计数自动弹出开关，保留联机计数与分类明细。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
