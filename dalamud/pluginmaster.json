@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.11.0.17",
+    "AssemblyVersion": "1.11.0.18",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.17/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.17/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.17/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.18/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.18/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.18/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797437767,
-    "Changelog": "- 强制提醒屏蔽改为同名 S 怪全国服、全分线生效；旧屏蔽记录自动迁移。\n- 主界面新增屏蔽列表，支持查看及解除屏蔽。\n- 服务器列表和跨界传送面板新增一键返回原服，保留天气前置和出货判定。",
+    "LastUpdate": 1797445095,
+    "Changelog": "- 跨界传送新增冰霜蓝磨砂、深海黑曜、银灰雾面、极光渐变磨砂四套皮肤，支持即时切换及本地保存。\n- 优化磨砂面板、服务器卡片、状态显示、收藏及路线按钮，适配经典与新版布局。\n- 仅调整 UI，保留原有跨界传送、返回原服及排队逻辑。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
