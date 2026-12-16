@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.11.0.18",
+    "AssemblyVersion": "1.11.0.19",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.18/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.18/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.18/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.19/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.19/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.19/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797445095,
-    "Changelog": "- 跨界传送新增冰霜蓝磨砂、深海黑曜、银灰雾面、极光渐变磨砂四套皮肤，支持即时切换及本地保存。\n- 优化磨砂面板、服务器卡片、状态显示、收藏及路线按钮，适配经典与新版布局。\n- 仅调整 UI，保留原有跨界传送、返回原服及排队逻辑。",
+    "LastUpdate": 1797446989,
+    "Changelog": "- 新增独立物品触发助手，支持单次、循环丢弃及指定车头预约；独立授权与库存核验，不启动施工。\n- 角色右键菜单新增临时车头和物品触发监听，支持本地 ET、秒数倒计时及取消预约。\n- 全部传送点右键主城水晶打开同组都市传送网，支持收藏和一键接驳。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
