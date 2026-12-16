@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.11.0.28",
+    "AssemblyVersion": "1.11.0.29",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.28/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.28/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.28/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.29/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.29/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.29/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797461237,
-    "Changelog": "- 采集、农怪、丢弃、制作计数新增本地持久化检查点，按角色、服务器、地图、分线及 CD 轮次校验恢复，保留24小时。\n- 掉线时保留最后本机计数，重连恢复分类明细及开始时间，避免重复恢复和重复上报。\n- 联机成员掉线不扣除已确认贡献；拒绝倒退快照，中转暂不可用时保留最后确认房间数量并标明非实时。",
+    "LastUpdate": 1797463620,
+    "Changelog": "- 插件卸载或版本更新前保存采集、农怪、丢弃、制作计数检查点，重新加载后核验并恢复同轮次数据。\n- 公网 HTTPS 联机房间身份及最后确认快照采用 Windows 当前用户加密保存，更新后尝试恢复原成员身份，不新建房间、不重复累计。\n- 保留原有24小时本地检查点、联机掉线保护和计数去重机制。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
