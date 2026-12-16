@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.11.0.9",
+    "AssemblyVersion": "1.11.0.10",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.9/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.9/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.9/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.10/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.10/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.10/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797378407,
-    "Changelog": "- 新增主监控室进闸进度升序、降序。\n- 新增可自定义百分比阈值的本地默语提醒，支持单次与多次。\n- 默语显示服务器、地图、S怪名称、当前进度、预计强制时间和剩余窗口。\n- 默认85%单次提醒，支持设置保存及同轮去重。",
+    "LastUpdate": 1797380234,
+    "Changelog": "- 主监控室新增进度提醒快捷入口，直接显示已启用的百分比及提醒模式。\n- 收起表头后仍保留进度提醒入口。\n- 提醒与聊天页面直接展示进闸进度提醒，取消双层折叠。\n- 新增80%、85%、90%、95%、99%、100%快捷阈值，保留既有配置。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
