@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.11.0.16",
+    "AssemblyVersion": "1.11.0.17",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.16/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.16/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.16/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.17/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.17/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.17/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797392862,
-    "Changelog": "- 主监控室右键新增单独屏蔽指定服务器 S 怪强制提醒，屏蔽名单本地保存并支持解除。\n- 100级天气 S 仅在已进闸、天气前置满足、达到强制提醒条件且暂无出货记录时提醒，同一有效天气窗口去重。\n- 已有出货记录或天气结束时不再播报，保留原有普通 S 提醒规则。",
+    "LastUpdate": 1797437767,
+    "Changelog": "- 强制提醒屏蔽改为同名 S 怪全国服、全分线生效；旧屏蔽记录自动迁移。\n- 主界面新增屏蔽列表，支持查看及解除屏蔽。\n- 服务器列表和跨界传送面板新增一键返回原服，保留天气前置和出货判定。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
