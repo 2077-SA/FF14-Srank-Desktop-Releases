@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.11.0.21",
+    "AssemblyVersion": "1.11.0.22",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.21/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.21/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.21/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.22/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.22/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.22/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797449588,
-    "Changelog": "- SS 优先保护：加强本地图系统提示、玩家喊话、Sonar 和原生怪物识别；出 SS 暂停后续接力，脱战后再次核验。\n- SS 本体纳入智能排车预备车序，区服地图分线隔离；聊天增加独立彩色标识。\n- 同服接力保留小队，不自动退队或解散；跨服保留原有授权检查。\n- 宠物踩点与独立物品触发窗口统一校验当前轮次出货，已出货不自动弹窗，并停止相关独立丢弃任务。",
+    "LastUpdate": 1797451041,
+    "Changelog": "- 新增实时出货雷达独立磨砂窗口，支持 S / SS、四大区多选、版本筛选、搜索、本服优先及紧凑模式。\n- 展开单条记录查看原生地图和坐标，支持打开地图、仅传送（需有效地图校验）、规划前往、复制信息及加入车序。\n- 复用 Sonar 出货与死亡校验，恢复缓存须复核；未知血量、分线及人数不伪造，地图按需加载，四套磨砂皮肤和独立字体颜色可保存。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
