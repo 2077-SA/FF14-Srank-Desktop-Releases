@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.11.0.22",
+    "AssemblyVersion": "1.11.0.23",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.22/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.22/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.22/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.23/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.23/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.23/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797451041,
-    "Changelog": "- 新增实时出货雷达独立磨砂窗口，支持 S / SS、四大区多选、版本筛选、搜索、本服优先及紧凑模式。\n- 展开单条记录查看原生地图和坐标，支持打开地图、仅传送（需有效地图校验）、规划前往、复制信息及加入车序。\n- 复用 Sonar 出货与死亡校验，恢复缓存须复核；未知血量、分线及人数不伪造，地图按需加载，四套磨砂皮肤和独立字体颜色可保存。",
+    "LastUpdate": 1797453600,
+    "Changelog": "- 新增 /fusionradar 原生聊天指令及 open、close、s、ss、all、local、help 子指令，支持游戏宏与仅本服筛选。\n- 出货雷达紧凑化：默认 350×285，单行表头，一行显示怪名、服务器和时间；筛选及外观收进弹出菜单，详情按需展开。\n- 修复指令回调编译错误，保留磨砂皮肤、出货监听和现有快捷操作。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
