@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.11.0.12",
+    "AssemblyVersion": "1.11.0.13",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.12/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.12/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.12/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.13/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.13/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.13/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797387120,
-    "Changelog": "- 加强车头喊话原始事件监听，交叉解析原始文本、结构化消息及显示文本。\n- 扩展 ET、指定车头纯数字预约、开打秒数、连续倒数及取消预约识别。\n- 支持多行原生地图坐标车序宏预览，匹配有效出货后确认入队。\n- 新增车头宏识别状态、最近接收时间及频道诊断。\n- 保留气息、ET、SS、脱战及歧义确认保护。",
+    "LastUpdate": 1797388402,
+    "Changelog": "- 已确认车序新增「已到达位置」按钮，手动确认后跳过站位、传送及寻路计算。\n- 核验当前服务器、地图、分线及目标有效性，停止所属追踪路线并等待死亡播报。\n- 支持未启动时指定当前站，其余站点顺序不变；保留死亡、脱战及 SS 接力保护。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
