@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.11.0.27",
+    "AssemblyVersion": "1.11.0.28",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.27/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.27/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.27/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.28/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.28/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.28/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797457481,
-    "Changelog": "- 采集、制作、农怪、丢弃任务启动或首次有效施工计数时自动打开施工计数悬浮窗。\n- 同一任务手动关闭后不反复弹出；新任务或新轮次重新弹出，不抢占操作焦点。\n- 新增默认开启的施工计数自动弹出开关，保留联机计数与分类明细。",
+    "LastUpdate": 1797461237,
+    "Changelog": "- 采集、农怪、丢弃、制作计数新增本地持久化检查点，按角色、服务器、地图、分线及 CD 轮次校验恢复，保留24小时。\n- 掉线时保留最后本机计数，重连恢复分类明细及开始时间，避免重复恢复和重复上报。\n- 联机成员掉线不扣除已确认贡献；拒绝倒退快照，中转暂不可用时保留最后确认房间数量并标明非实时。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
