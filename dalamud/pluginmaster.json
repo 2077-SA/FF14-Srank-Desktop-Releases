@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.11.0.35",
+    "AssemblyVersion": "1.11.0.36",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.35/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.35/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.35/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.36/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.36/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.36/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797475354,
-    "Changelog": "- 补齐伽马天气/ET前置显示与提醒，夜间ET17:00–次日09:00窗口结束后保留计划并停止巡回。\n- 优化伽马、兀鲁忽乃朝鲁的VN网格坐标接驳、分段重试及失败点回查。\n- 修复南迪#09、#16相关寻路恢复策略，增加六种接驳尝试、25秒寻路超时及实际VN终点诊断；未抵达点位不计入完成。",
+    "LastUpdate": 1797477861,
+    "Changelog": "- 伽马与夺心魔新增默认提前现实时间10分钟抵达路线首个有效候选点并等待前置窗口，支持自定义提前时间。\n- 提前驻守期间续验同轮次Nest候选点，保留Bear优先、Nest辅助和现有寻路策略。\n- 紧急修复公共传送unknown-result残留锁及预设施工过早暂停问题，核验实际抵达和原生空闲状态，暂时忙碌有界等待，禁止重复提交未确认请求。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
