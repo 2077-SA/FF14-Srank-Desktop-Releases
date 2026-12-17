@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.11.0.41",
+    "AssemblyVersion": "1.11.0.42",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.41/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.41/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.41/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.42/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.42/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.42/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797530954,
-    "Changelog": "- 简化全局聊天消息及施工提示，保留关键结果与异常通知。\n- S / SS 标签支持独立显示开关及自定义颜色。\n- 重构实时雷达表格，固定表头、统一列宽、自适应窗口和独立详情区。\n- S 出货自动弹出雷达，无有效目标时自动收起。\n- 同大区 5.0–7.0 多只有效 S 自动确认并启动排车，本服优先，其余按播报顺序，不打断当前站。",
+    "LastUpdate": 1797532840,
+    "Changelog": "- 新增全局设置模糊搜索，覆盖 22 个功能分组、162 项设置索引，支持关键词、英文简称及常用别名。\n- 重构设置分类，新增雷达与施工分类；搜索结果直接打开对应设置组。\n- 新手教程新增设置位置索引，支持搜索、路径说明及快捷跳转。\n- 修复设置架构迁移后的进闸提醒入口回归校验。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
