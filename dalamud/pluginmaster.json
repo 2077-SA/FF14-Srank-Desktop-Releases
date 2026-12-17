@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.11.0.33",
+    "AssemblyVersion": "1.11.0.34",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.33/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.33/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.33/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.34/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.34/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.34/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797472240,
-    "Changelog": "- 新增南迪、夺心魔、凯撒贝希摩斯的全图备用巡回：候选核验失败、未知或12秒超时时自动切换至内置全部点位。\n- 复用专属路线及 VN 飞行寻路，备用巡回不逐点驻守、不使用图内传送。\n- 保留地图分线、CD、月相、宠物及气息校验，追踪助手单独标记备用巡回，不将访问记录当作排除点位上传。",
+    "LastUpdate": 1797474094,
+    "Changelog": "- 2.0–7.0 S怪地图排点优先 Bear，失败或12秒超时转 Nest；保留服务器、地图分线、CD轮次及坐标核验。\n- 新增4.0兀鲁忽乃朝鲁和伽马施工巡回：FATE 手动确认、ET17:00–次日09:00及迷你亚历山大前置。\n- 五只专属施工目标优先有效候选点，双源均不可用才全图备用巡回；取得有效候选后在航段结束时切换。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
