@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.11.0.30",
+    "AssemblyVersion": "1.11.0.31",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.30/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.30/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.30/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.31/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.31/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.31/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797466852,
-    "Changelog": "- 新增本地施工结果记录，支持出货、未检测到气息、联机出货和目击死亡分类，搜索分页及明细查看。\n- 施工计数悬浮窗升级液态玻璃风格，默认自动识别农怪、采集、制作及丢弃板块，支持关闭专注。\n- 新增施工交接码，支持本地生成、复制、预览和导入，24小时有效，按同轮次逐项取较大值防止重复累计。\n- 智能排车 SS 安静确认窗口缩短至1.5秒，复用同一已确认窗口并保留传送前复核。\n- 修复交接码 SDK 输入框兼容性、存档边界及旧传送界面残留引用。",
+    "LastUpdate": 1797467904,
+    "Changelog": "- 狭缝施工计数新增10码内小异亚实时数量、10只要求、剩余数量及进度条。\n- 进闸后自动弹出施工计数，支持宠物板块专注显示；观测超时或轮次变化时显示未知，不计入个人累计或联机贡献。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
