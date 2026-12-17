@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.11.0.34",
+    "AssemblyVersion": "1.11.0.35",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.34/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.34/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.34/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.35/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.35/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.35/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797474094,
-    "Changelog": "- 2.0–7.0 S怪地图排点优先 Bear，失败或12秒超时转 Nest；保留服务器、地图分线、CD轮次及坐标核验。\n- 新增4.0兀鲁忽乃朝鲁和伽马施工巡回：FATE 手动确认、ET17:00–次日09:00及迷你亚历山大前置。\n- 五只专属施工目标优先有效候选点，双源均不可用才全图备用巡回；取得有效候选后在航段结束时切换。",
+    "LastUpdate": 1797475354,
+    "Changelog": "- 补齐伽马天气/ET前置显示与提醒，夜间ET17:00–次日09:00窗口结束后保留计划并停止巡回。\n- 优化伽马、兀鲁忽乃朝鲁的VN网格坐标接驳、分段重试及失败点回查。\n- 修复南迪#09、#16相关寻路恢复策略，增加六种接驳尝试、25秒寻路超时及实际VN终点诊断；未抵达点位不计入完成。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
