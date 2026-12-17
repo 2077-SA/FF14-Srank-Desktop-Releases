@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.11.0.37",
+    "AssemblyVersion": "1.11.0.38",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.37/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.37/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.37/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.38/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.38/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.38/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797479658,
-    "Changelog": "- 新增布隆特斯站点预设，支持水煮蛋库存检查、按需NPC补给及落地进食核验。\n- 新增咕尔呱洛斯满月ET窗口预设，支持提前10分钟驻守、窗口开启后离点重新踩点及全图备用巡回。\n- 两只新增S怪接入六次网格接驳、失败点回查及未抵达不计点保护；修正国服SDK商店身份核验兼容性。",
+    "LastUpdate": 1797523829,
+    "Changelog": "- 新增萨法特（跳楼）固定路线预设，核验地形与实际坠落，未出气立即飞回，不等待回血。\n- S怪速览的返回原服、全部传送点、实时出货雷达改为独立横幅；五大主城默认置前，支持传送点自定义排序及保存。\n- 修复未授权自动返服、S/SS聊天重复播报缺少快捷链接；新增S/SS标签独立调色。\n- 修复物品触发监听的右键菜单归属，Fusion原生菜单标识统一为F。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
