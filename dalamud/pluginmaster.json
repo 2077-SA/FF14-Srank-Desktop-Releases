@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.11.0.51",
+    "AssemblyVersion": "1.11.0.52",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.51/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.51/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.51/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.52/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.52/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.52/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797586663,
-    "Changelog": "- 独立出货详情新增打开游戏原生地图、单独规划前往和打开地图并规划前往三个操作；规划前往使用原生小水晶图标，单独规划在 VN 失败时也不会自动打开地图。\n- Sonar S/SS 死亡播报关联到对应目标，自动关闭独立出货详情、标注 ☠ 已死亡与播报接收时间，不再追踪死亡目标。\n- 新增本地持久化 Sonar 出货记录，最多保留 512 条，支持仅查看死亡目标；重复死亡播报不会覆盖首次接收时间，重启后保留。\n- 保留原生地图回看、窗口记忆及锁定、现有排车与传送保护。",
+    "LastUpdate": 1797611621,
+    "Changelog": "- 独立出货详情升级为历史图册，支持四大区与 2.0–7.0 版本组合筛选、上一页/下一页/首页、历史刷新及仅死亡记录。\n- 新增窗口折叠和每页 1–6 个 S/SS 目标显示，宽窗口自动双列；显示数量、折叠及定位点偏好自动记忆。\n- 地图定位点支持自定义颜色、透明度和可关闭的柔和呼吸式光环；仅加载当前页地图，折叠与翻页释放不再使用的纹理。\n- 保留死亡时间、死亡自动关闭（多目标仅移除对应死亡卡片）、原生地图、独立规划、窗口位置记忆及锁定。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
