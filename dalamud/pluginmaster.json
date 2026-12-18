@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.11.0.56",
+    "AssemblyVersion": "1.11.0.57",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.56/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.56/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.56/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.57/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.57/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.57/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797630441,
-    "Changelog": "- 新增挂机地图工作台，伊尔美格、迷津、克扎玛乌卡湿地、伽马、奥山优先，支持1–4张地图自由组合。\n- 横竖版自由切换，点位列表默认左侧，可调整位置和比例；自动保存布局。\n- 动态编号点位与区服进度卡，悬停查看完整明细；点击地图点位或卡片并确认服线后启动已核验点位寻路。\n- 保留全国服推荐、奥山提前4小时提醒和数据过期保护；仅Bear已核验点位支持寻路，Nest独立点位暂仅展示。",
+    "LastUpdate": 1797631775,
+    "Changelog": "- 挂机推荐每批核验16服线，每轮自动续扫最多48服线，双路错峰并发，四大区和所选地图优先交错覆盖。\n- 共享短时Bear静态目录，逐服线独立核验候选及轮次；已核验结果实时展示，连续失败自动暂停和退避。\n- 地图信息卡按尺寸最多展示6服，优先覆盖不同大区；左侧可展开完整符合区服与分线，显示实际核验覆盖数。\n- 保留全国服推荐、奥山提前4小时提醒、点位过期和寻路确认保护；实际提速幅度仍需游戏内验证。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
