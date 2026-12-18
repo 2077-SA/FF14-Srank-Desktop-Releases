@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.11.0.50",
+    "AssemblyVersion": "1.11.0.51",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.50/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.50/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.50/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.51/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.51/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.51/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797583694,
-    "Changelog": "- 传送目录、Fusion 收藏、速览及都市传送网显示游戏原生大小水晶图标，保留现有传送与右键操作。\n- 新增最近传送列表，保留最近 16 个不同的大水晶，按核验抵达顺序排列并记录最后抵达时间；重启保留，不影响收藏及手动排序。\n- Fusion 独立出货窗口使用结构化怪物信息、原生地图与蓝色定位标记，不直接复制聊天原文。\n- 修复 VN 地面投影失败连续卡住，增加不同方向候选点、跨地形候补与有限重试，保留抵达及完整路线校验。\n- 独立出货窗口显示真实追踪状态、保留窗口记忆和固定功能。",
+    "LastUpdate": 1797586663,
+    "Changelog": "- 独立出货详情新增打开游戏原生地图、单独规划前往和打开地图并规划前往三个操作；规划前往使用原生小水晶图标，单独规划在 VN 失败时也不会自动打开地图。\n- Sonar S/SS 死亡播报关联到对应目标，自动关闭独立出货详情、标注 ☠ 已死亡与播报接收时间，不再追踪死亡目标。\n- 新增本地持久化 Sonar 出货记录，最多保留 512 条，支持仅查看死亡目标；重复死亡播报不会覆盖首次接收时间，重启后保留。\n- 保留原生地图回看、窗口记忆及锁定、现有排车与传送保护。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
