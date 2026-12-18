@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.11.0.45",
+    "AssemblyVersion": "1.11.0.46",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.45/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.45/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.45/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.46/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.46/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.46/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797558890,
-    "Changelog": "- 时间轴始终跟随主监控室版本多选，全国服模式仅放开区服限制，切换版本自动刷新并回到第一页。\n- 背景跟随主监控室主题及自定义色调，支持 0–100% 不透明度、冷却/进闸/强制标记独立色盘及恢复默认。\n- 悬停刻度或时间条显示精确本地时间、CD 进闸及预计强制时间，单怪历史分析时间轴同步支持。",
+    "LastUpdate": 1797560294,
+    "Changelog": "- 跨界传送新增全透明皮肤，取消窗口与子面板背景及磨砂，主要字体适度加粗描边，保留选中和悬停提示。\n- 新增可折叠表头和自适应双列服务器列表，收起时仅显示服务器及必要传送状态；展开恢复完整管理。\n- 自动保存皮肤及折叠状态，保留现有传送校验、收藏、路线管理与停止入口。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
