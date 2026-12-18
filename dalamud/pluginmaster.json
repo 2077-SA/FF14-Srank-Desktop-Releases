@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.11.0.44",
+    "AssemblyVersion": "1.11.0.45",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.44/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.44/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.44/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.45/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.45/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.45/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797557859,
-    "Changelog": "- 全局狩猎时间轴新增未来 48/72 小时、跨日刻度、1–4 列自适应布局、全国服独立视图与分页；历史分析页同步扩展时间范围。\n- 新增已进闸、未进闸、混合三种快捷筛选，显示各类别数量并保存选择。\n- 左键怪名单击定位监控室、双击发送相关信息；右键单击隐藏、双击进入设置，支持滚轮翻页及鼠标穿透保护。\n- 首次打开时间轴前展示独立图文使用说明，确认后保存阅读状态，设置中可再次查看。",
+    "LastUpdate": 1797558890,
+    "Changelog": "- 时间轴始终跟随主监控室版本多选，全国服模式仅放开区服限制，切换版本自动刷新并回到第一页。\n- 背景跟随主监控室主题及自定义色调，支持 0–100% 不透明度、冷却/进闸/强制标记独立色盘及恢复默认。\n- 悬停刻度或时间条显示精确本地时间、CD 进闸及预计强制时间，单怪历史分析时间轴同步支持。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
