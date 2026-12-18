@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.11.0.53",
+    "AssemblyVersion": "1.11.0.54",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.53/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.53/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.53/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.54/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.54/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.54/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797615093,
-    "Changelog": "- 新增挂机点位推荐：自动继承主监控室四大区、区服及 2.0–7.0 版本筛选；支持最近路线、覆盖区服和进闸进度三种排序。\n- 原生地图显示已核验的共享候选坐标、覆盖服务器及分线、进闸进度；每批最多 8 个服线，过期、死亡或轮次变更自动移除。\n- S 怪速览顶部新增出货详情与挂机点位推荐入口，直接打开或聚焦独立窗口；无实时出货时进入历史图册。\n- Fusion 自有聊天播报的分隔点统一显示为 →，保留版本号、数字、坐标、地图链接及第三方原始播报。",
+    "LastUpdate": 1797618778,
+    "Changelog": "- 副本及切图免打扰：暂停出货详情实时弹窗，自动收起已打开的实时详情，不积压旧弹窗；离开后恢复新出货提醒。\n- 副本内出货与死亡记录照常保存，速览仍可手动查看历史图册，禁止从历史发起追踪。\n- 强化怪物狩猎招募板 ET：支持 950、950开打、集合时间、全角数字、中文时刻及改期、取消识别，保留当前同服同图分线气息校验。\n- 招募预约缓存最长10分钟，最新时间替换旧待确认内容，避免重复提醒；简写、改期和多候选需确认，不主动刷新招募板或加入队伍。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
