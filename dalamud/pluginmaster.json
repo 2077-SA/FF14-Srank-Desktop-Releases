@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.11.0.46",
+    "AssemblyVersion": "1.11.0.48",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.46/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.46/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.46/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.48/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.48/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.48/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797560294,
-    "Changelog": "- 跨界传送新增全透明皮肤，取消窗口与子面板背景及磨砂，主要字体适度加粗描边，保留选中和悬停提示。\n- 新增可折叠表头和自适应双列服务器列表，收起时仅显示服务器及必要传送状态；展开恢复完整管理。\n- 自动保存皮肤及折叠状态，保留现有传送校验、收藏、路线管理与停止入口。",
+    "LastUpdate": 1797572574,
+    "Changelog": "- 新增 23 个常用 Fusion 窗口的位置自动记忆，独立保存坐标、重开与重启后恢复；分辨率变化时保留可操作区域。\n- 新增窗口位置锁定与一键解除常用窗口锁定；主监控室、出货定格窗口提供快捷按钮，锁定不影响正常交互。\n- 合并 Sonar S/SS 出货播报的打开地图与规划前往快捷入口。\n- 新增独立的 Sonar 最新出货消息定格窗口，保留原文与快捷路线入口，不影响原生聊天。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
