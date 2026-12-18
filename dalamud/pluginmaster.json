@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.11.0.42",
+    "AssemblyVersion": "1.11.0.43",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.42/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.42/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.42/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.43/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.43/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.43/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797532840,
-    "Changelog": "- 新增全局设置模糊搜索，覆盖 22 个功能分组、162 项设置索引，支持关键词、英文简称及常用别名。\n- 重构设置分类，新增雷达与施工分类；搜索结果直接打开对应设置组。\n- 新手教程新增设置位置索引，支持搜索、路径说明及快捷跳转。\n- 修复设置架构迁移后的进闸提醒入口回归校验。",
+    "LastUpdate": 1797556269,
+    "Changelog": "- 新增全透明狩猎时间轴，支持未来 6/12/24 小时 CD、筛选、固定目标及鼠标穿透。\n- 新增单只 S 怪历史档案、进度分布、趋势分析与未来 15/30/60 分钟条件样本占比；样本不足不预测。\n- 简化单线、多线及重复施工配置，新增实际执行目标预览和启动阻塞原因。\n- 默认出货气息核验由 5 秒缩短至 2 秒，保留自定义范围。\n- 优化雷达、施工列表、监控倒计时、时间轴及教程的缓存与分页，核心出货识别不降频。\n- 简化强制及进度默语，新增天气进闸提前提醒与每窗口去重。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
