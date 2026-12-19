@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.11.0.57",
+    "AssemblyVersion": "1.11.0.58",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.57/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.57/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.57/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.58/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.58/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.58/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797631775,
-    "Changelog": "- 挂机推荐每批核验16服线，每轮自动续扫最多48服线，双路错峰并发，四大区和所选地图优先交错覆盖。\n- 共享短时Bear静态目录，逐服线独立核验候选及轮次；已核验结果实时展示，连续失败自动暂停和退避。\n- 地图信息卡按尺寸最多展示6服，优先覆盖不同大区；左侧可展开完整符合区服与分线，显示实际核验覆盖数。\n- 保留全国服推荐、奥山提前4小时提醒、点位过期和寻路确认保护；实际提速幅度仍需游戏内验证。",
+    "LastUpdate": 1797642356,
+    "Changelog": "- 智能排车默认锁定，须勾选了解行为并确认本次游戏会话授权，授权成功不自动启动。\n- 自动排车默认关闭，旧配置不恢复；须单独启用，只接受开启后的新出货作为自动启动依据。\n- 停止车序、撤销授权、登出或本轮结束后解除自动启动许可；执行层复核会话和权限，缓存不能授权。\n- 未授权时仍可监听出货和查看地图；排车与战斗、离队及解散小队授权独立，游戏内效果仍待验证。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
