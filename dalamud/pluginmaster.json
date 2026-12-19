@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.11.0.59",
+    "AssemblyVersion": "1.11.0.60",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.59/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.59/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.59/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.60/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.60/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.60/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797696901,
-    "Changelog": "- 修复 Nest 独立排点静态排除点和局部坐标不匹配导致整体核验失败，未知点保留灰色。\n- Nest 排点按 5 秒刷新间隔尝试查询，限制并发并合并重复请求；有效证据保留 15 分钟，轮次变化立即失效。\n- 双源模式 Bear 与 Nest 并行核验，合并确认排除；不将 Nest 数据误写为 Bear 或本地标记。\n- 支持单点与批量发送游戏原生可点击地图坐标，保留智能排车会话授权及防误启动。已通过完整编译与回归测试，游戏内效果仍待验证。",
+    "LastUpdate": 1797698024,
+    "Changelog": "- Bear 与 Nest 双源同时连接并主动同步，取消 Nest 待命；不同轮次隔离。\n- Nest 排点复用公共请求及网络连接；挂机推荐采用独立核验队列，联合排除并显示区服及来源。\n- Nest 独立模式支持进图自动核验、聊天报点与原生地图坐标；保留 5 秒刷新、15 分钟有效期及原有防误启动保护。\n- 已通过 Windows 编译与 89 项 CI 检查；实际游戏表现尚待验证。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
