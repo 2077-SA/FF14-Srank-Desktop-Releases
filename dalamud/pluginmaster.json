@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.11.0.69",
+    "AssemblyVersion": "1.11.0.70",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.69/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.69/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.69/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.70/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.70/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.70/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797724782,
-    "Changelog": "- SS 点位详情图新增绿色玩家实时位置，范围及快照有效性校验，保留原有前置和 SS 标点点击。\n- 手动单点和速览目标喊话使用游戏原生 <flag> 地图链接；全部点位按 1–4 号及 SS 预计点逐条发送（5 条 / 2.2 秒间隔），换服、地图或分线时停止。\n- 暂存并恢复原有游戏地图标记，原生标记或提交失败不降级明文；自动频道播报保留原有合并文本和会话授权。\n- 98 项构建和回归检查通过；游戏内其他玩家点击原生坐标的实际效果仍待实测。",
+    "LastUpdate": 1797726870,
+    "Changelog": "- 修复 Bear/Nest 双源同名 S 怪大小写不一致造成 CD 重复记录、施工状态无法核验的问题。\n- 统一监控室、施工助手、进图 CD 与施工预设的窗口判定；明确区分冷却与数据待核验，不使用过期数据授权施工。\n- 切换施工地图、服务器、分线或轮次后本机计数归零；返回原地区也重新计数，保留历史记录、操作日志与联机房间计数。\n- 100 项 Windows 构建和回归检查通过；游戏内仍需实测。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
