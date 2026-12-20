@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.11.0.72",
+    "AssemblyVersion": "1.11.0.73",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.72/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.72/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.72/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.73/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.73/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.73/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797732659,
-    "Changelog": "- 临时回滚全局自定义字体家族，彻底移除新增的独立异步字体图集及相关选择入口。\n- 恢复跟随卫月默认字体家族和原有字号档位，旧自定义字体配置不再生效。\n- 保留 1.11.0.71 的施工趣味提示、连续尝试计数与其他修复。\n- Windows 完整构建和回归检查通过；游戏内仍需实测。",
+    "LastUpdate": 1797745635,
+    "Changelog": "- 出货详情精简：收起状态仅保留目标名称、区服与地图，双击有效地图直接规划前往；历史与失效记录继续保留但禁止误寻路。\n- 实时数据刷新：新增可选 5 秒刷新，默认关闭，保留上游限频、请求退避和单任务互斥。\n- 出货弹窗设置：提醒与聊天 → 出货与弹窗可关闭自动出货详情弹窗，历史记录与主动打开功能不受影响。\n- 天气前置提醒：天气 S 进度提醒追加下次符合条件的天气时间和预计等待时长；当前已满足天气时显示剩余窗口。\n- 字体稳定性：保留上一正式版默认字体回滚，不引入字体族或自定义字体图集。\n- Windows 完整构建与回归检查通过；游戏内实际运行仍需验证。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
