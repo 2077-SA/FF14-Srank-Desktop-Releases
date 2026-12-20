@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.11.0.83",
+    "AssemblyVersion": "1.11.0.84",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.83/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.83/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.83/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.84/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.84/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.84/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797799651,
-    "Changelog": "- 保留完整跨服界面，新增简约四大区服务器网格，支持一键跨服、返回原服、当前服标记和宽度自适应。\n- 监控室搜索、进闸、关注、排序、提醒、统计及翻页集中至顶部；数据源详细设置收纳至菜单，窄屏提供小区和扩展筛选弹窗，压缩表头及行高以扩大监控列表区域。",
+    "LastUpdate": 1797801649,
+    "Changelog": "- 速览新增独立天气、月相、ET、采集前置卡片预览，支持四大区、小服和分线，与主监控室双向联动区服、版本筛选。\n- 结合各服 CD 显示首次前置重合时间、倒计时及届时 CD 进度，支持查看未来五次前置窗口，并区分旧快照和未核验数据。\n- 监控表格根据可用空间和记录数量自动调整行高、垂直居中内容，记录较多时保留紧凑布局，列宽随窗口变化并支持手动调整。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
