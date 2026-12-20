@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.11.0.81",
+    "AssemblyVersion": "1.11.0.82",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.81/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.81/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.81/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.82/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.82/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.82/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797796311,
-    "Changelog": "- 进图排点提速：双源并行核验期间可先展示已核验的单源预览，完整结果仍进行双源合并。\n- 地图排点提速：切换地图、分线或 CD 轮次时取消旧 Bear 查询，不继承原目标限频；复用同轮次短时核验结果。\n- Nest 读取提速：复用已完成的公共数据，优化前台历史分页与快速预览的等待。\n- 单点本地缓存：实际进图且完整核验仅剩一个候选点时保存至本地，再次进图或手动排点可以查看缓存预览；换轮、死亡及冲突证据失效。",
+    "LastUpdate": 1797797624,
+    "Changelog": "- 施工聊天趣味升级：新增按连续未出货次数分档轮换的吐槽，加入第50次、第100次等里程碑彩蛋，保留真实施工次数。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
