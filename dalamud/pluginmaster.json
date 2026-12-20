@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.11.0.82",
+    "AssemblyVersion": "1.11.0.83",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.82/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.82/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.82/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.83/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.83/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.83/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797797624,
-    "Changelog": "- 施工聊天趣味升级：新增按连续未出货次数分档轮换的吐槽，加入第50次、第100次等里程碑彩蛋，保留真实施工次数。",
+    "LastUpdate": 1797799651,
+    "Changelog": "- 保留完整跨服界面，新增简约四大区服务器网格，支持一键跨服、返回原服、当前服标记和宽度自适应。\n- 监控室搜索、进闸、关注、排序、提醒、统计及翻页集中至顶部；数据源详细设置收纳至菜单，窄屏提供小区和扩展筛选弹窗，压缩表头及行高以扩大监控列表区域。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
