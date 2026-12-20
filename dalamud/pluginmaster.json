@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.11.0.77",
+    "AssemblyVersion": "1.11.0.78",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.77/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.77/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.77/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.78/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.78/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.78/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797754405,
-    "Changelog": "- 天气前置预览每只 S 怪的未来窗口由 3 条增加至 5 条，涵盖现有天气、月相、ET 和采集前置。\n- 保留原有折叠布局、时间顺序及倒计时。",
+    "LastUpdate": 1797755321,
+    "Changelog": "- 新增狭缝大区排点入口，支持选择陆行鸟、莫古力、猫小胖或豆豆柴，只读取已进闸的有效服线。\n- 天外天垓地图汇总候选点，显示每个点位对应的小服、分线及核验明细，区分已排除和未核实信息。\n- 复用 Bear/Nest 独立核验及限流机制，切换大区时清除旧结果，不影响原有挂机点位推荐。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
