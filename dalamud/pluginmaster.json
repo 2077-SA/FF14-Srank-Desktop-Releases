@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.11.0.71",
+    "AssemblyVersion": "1.11.0.72",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.71/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.71/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.71/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.72/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.72/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.72/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797730273,
-    "Changelog": "- 新增全局字体选择：跟随卫月、微软雅黑、微软雅黑粗体、黑体、宋体、楷体，支持自动保存与加载失败回退。\n- 全局字体覆盖 Fusion 主界面和独立窗口，ET 确认保留独立字号。\n- 未出货提示加入 8 条轮换彩蛋，按 S 怪、区服、分线和 CD 轮次累计连续尝试次数，复用历史并避免重复计数，不额外刷屏。\n- 102 项 Windows 构建和回归检查通过；游戏内仍需实测。",
+    "LastUpdate": 1797732659,
+    "Changelog": "- 临时回滚全局自定义字体家族，彻底移除新增的独立异步字体图集及相关选择入口。\n- 恢复跟随卫月默认字体家族和原有字号档位，旧自定义字体配置不再生效。\n- 保留 1.11.0.71 的施工趣味提示、连续尝试计数与其他修复。\n- Windows 完整构建和回归检查通过；游戏内仍需实测。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
