@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.11.0.97",
+    "AssemblyVersion": "1.11.0.99",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.97/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.97/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.97/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.99/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.99/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.99/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797879930,
-    "Changelog": "- 合并 Sonar 最近传送点、前往链接、出货进度和随机调侃至同一条聊天消息，不重复显示服务器及地图。\n- 保留可点击的传送与寻路链接，支持本服及跨服。\n- 无法核验最近水晶或关闭水晶推荐时，保留独立出货进度提示；关闭出货进度后维持原版传送提示。",
+    "LastUpdate": 1797884809,
+    "Changelog": "- 新版速览紧凑布局：缩小默认窗口、按钮高度和留白，保留经典版及自定义尺寸。\n- 主监控室入口在展开和收起状态均可一键直达；新增轻量手动收起条，保留 ET 和必要倒计时。\n- 加快进图排点，优先显示同轮缓存、Bear 当前点位或已核验单源预览，后台继续校验并合并双源。\n- 复用 Bear 网络连接与短时核验结果，Nest 支持同轮缓存预览；保留单点本地缓存、换服换线换轮隔离及气息、寻路保护。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
