@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.11.0.90",
+    "AssemblyVersion": "1.11.0.92",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.90/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.90/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.90/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.92/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.92/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.92/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797824978,
-    "Changelog": "- 新增天气预报机器人预计结束时间，按预设施工次数、间隔和实际读条耗时动态计算剩余耗时及本地结束时间。\n- 预设队列支持各目标预计剩余耗时，施工次数达成后记录实际完成时间；预计时间不改变任务停止条件。",
+    "LastUpdate": 1797838706,
+    "Changelog": "- 修复 ET 聊天预约误识别：核验本地气息或已抵达车站及区服、地图、分线；新人频道等跨地图聊天不再自动触发，离场取消待确认预约。\n- 放大智能排车入口、启停按钮和施工助手内的排车按钮。\n- 新增各频道独立坐标快捷入口颜色与屏蔽设置，区分 Sonar、新人、小队、喊话等频道，保留原始游戏聊天。\n- 新增 Fusion 专用聊天窗口，支持地图和寻路操作、自动滚动与历史翻页；增加原生 Echo 分栏设置指引及 /srankchat 指令。\n- 出货详情中已死亡记录统一标红；补全单源预览、核验和本机缓存候选点位的寻路入口。\n- 新增宏模板管理，可分别编辑、保存、恢复目标喊话、SS 播报和指令宏，保留动态坐标占位符。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
