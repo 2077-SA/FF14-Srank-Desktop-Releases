@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.11.0.89",
+    "AssemblyVersion": "1.11.0.90",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.89/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.89/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.89/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.90/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.90/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.90/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797823521,
-    "Changelog": "- 修复天气预报机器人原地重复施工误触发30分钟单圈巡回超时的问题。\n- 核验站位后按预设次数和施法间隔执行，以预设次数完成为正常结束条件。\n- 长时间施工支持同轮次 Nest 点位证据刷新，保留已确认次数；保留出货、手动停止以及真实寻路或施法异常保护。",
+    "LastUpdate": 1797824978,
+    "Changelog": "- 新增天气预报机器人预计结束时间，按预设施工次数、间隔和实际读条耗时动态计算剩余耗时及本地结束时间。\n- 预设队列支持各目标预计剩余耗时，施工次数达成后记录实际完成时间；预计时间不改变任务停止条件。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
