@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.11.0.95",
+    "AssemblyVersion": "1.11.0.96",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.95/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.95/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.95/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.96/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.96/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.96/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797843950,
-    "Changelog": "- 新增独立的新版悬浮速览：快捷工作台、S 怪关注、常用传送、智能排车四个分区。\n- 固定顶部 ET、开怪倒计时与导航，自适应快捷按钮网格，支持主要内容区独立滚动。\n- S 怪关注新增状态进度卡片，保留关注、筛选、表格、排点、传送及历史分析。\n- 集中常用传送、跨服收藏、预设目的地、返回原服与都市传送网入口。\n- 经典速览完整保留，支持窗口内或设置切换；新版独立记忆位置、尺寸和锁定状态，兼容现有主题与自动收起。",
+    "LastUpdate": 1797878783,
+    "Changelog": "- 新增 Sonar 出货进度提示，按同服同怪的主监控窗口进度显示百分比，同步至原生聊天与 Fusion 专用聊天。\n- 新增 7 个进度档位、28 条随机调侃，包含早产儿、闪电发货、压轴嘉宾等趣味评价。\n- 重复播报自动去重，旧数据、CD 已重置及分线不明时显示暂未核验；不会将冷却进度当作出货进度。\n- 进度提示和随机调侃支持在设置中分别关闭。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
