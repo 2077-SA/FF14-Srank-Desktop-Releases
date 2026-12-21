@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.11.0.94",
+    "AssemblyVersion": "1.11.0.95",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.94/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.94/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.94/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.95/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.95/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.95/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797841087,
-    "Changelog": "- 新增 /fschat 消息内容 指令：在游戏原生聊天输入框直接向当前 Fusion 联机房间发送文字，不带参数则打开房间聊天窗口。\n- 支持发送确认、失败及超时提示，保留消息大小写和内部空格；沿用现有房间身份校验和隔离机制。\n- 原 /srankchat 入口保留，兼容 1.11.0.93 房间中转协议。",
+    "LastUpdate": 1797843950,
+    "Changelog": "- 新增独立的新版悬浮速览：快捷工作台、S 怪关注、常用传送、智能排车四个分区。\n- 固定顶部 ET、开怪倒计时与导航，自适应快捷按钮网格，支持主要内容区独立滚动。\n- S 怪关注新增状态进度卡片，保留关注、筛选、表格、排点、传送及历史分析。\n- 集中常用传送、跨服收藏、预设目的地、返回原服与都市传送网入口。\n- 经典速览完整保留，支持窗口内或设置切换；新版独立记忆位置、尺寸和锁定状态，兼容现有主题与自动收起。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
