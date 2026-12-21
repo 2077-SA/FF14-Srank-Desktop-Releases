@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.11.0.85",
+    "AssemblyVersion": "1.11.0.86",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.85/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.85/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.85/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.86/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.86/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.86/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797803235,
-    "Changelog": "- 天气前置预览适配新版 UI、主题色盘和磨砂背景，单目标卡片横向铺满，多目标紧凑切换并显示倒计时。\n- 压缩顶部控制区，取消固定高度卡片区，各服预测表格自适应行高和列宽；未来五次前置窗口收纳至弹出面板。\n- 新增各服及分线候选点位列，显示剩余数量，点击打开对应排点图；复用同轮次缓存并顺序核验，区分已核验、部分数据和本地单点缓存。",
+    "LastUpdate": 1797815754,
+    "Changelog": "- 统一跨界传送白字提示，显示目标及战后保留状态，提供可点击的取消请求，避免重复提交。\n- 跨界传送支持预设抵达后的地图，脱战后确认 SS 本体及前置状态，核验抵达目标服务器后接续地图传送。\n- 原生基本情报栏新增可独立启用的「跨界传送」「预设跨界」入口，默认关闭，设置内可分别添加或移除。\n- 出货详情收起时仅显示当前目标与地图，点击展开未死亡目标列表，单击切换地图，双击规划前往，保留地图双击及历史翻阅。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
