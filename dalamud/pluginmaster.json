@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.11.0.99",
+    "AssemblyVersion": "1.12.0.0",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.99/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.99/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.99/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.0/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.0/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.0/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797884809,
-    "Changelog": "- 新版速览紧凑布局：缩小默认窗口、按钮高度和留白，保留经典版及自定义尺寸。\n- 主监控室入口在展开和收起状态均可一键直达；新增轻量手动收起条，保留 ET 和必要倒计时。\n- 加快进图排点，优先显示同轮缓存、Bear 当前点位或已核验单源预览，后台继续校验并合并双源。\n- 复用 Bear 网络连接与短时核验结果，Nest 支持同轮缓存预览；保留单点本地缓存、换服换线换轮隔离及气息、寻路保护。",
+    "LastUpdate": 1797892591,
+    "Changelog": "- 施工计数窗口显示实际施工服务器、地图及分线，例如拂晓之间-萨维奈岛。\n- 施工助手、历史记录及操作记录显示原始施工地点，支持按地图名称搜索。\n- 联机分享附带施工地点，多地点房间汇总支持悬停查看地点列表。\n- 保留原有施工计数及换图重置逻辑。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
