@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.11.0.86",
+    "AssemblyVersion": "1.11.0.87",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.86/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.86/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.86/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.87/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.87/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.11.0.87/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797815754,
-    "Changelog": "- 统一跨界传送白字提示，显示目标及战后保留状态，提供可点击的取消请求，避免重复提交。\n- 跨界传送支持预设抵达后的地图，脱战后确认 SS 本体及前置状态，核验抵达目标服务器后接续地图传送。\n- 原生基本情报栏新增可独立启用的「跨界传送」「预设跨界」入口，默认关闭，设置内可分别添加或移除。\n- 出货详情收起时仅显示当前目标与地图，点击展开未死亡目标列表，单击切换地图，双击规划前往，保留地图双击及历史翻阅。",
+    "LastUpdate": 1797816740,
+    "Changelog": "- 跨界预设目的地改为独立目录，支持全部、2.0–7.0 及其他版本筛选。\n- 按资料片和地区分组，可独立展开或折叠；双列表格显示已解锁地图及可用以太之光。\n- 支持搜索地图、地区和水晶名称，扩大目的地面板并自适应窗口尺寸。\n- 完整跨界、简约跨界、基本情报栏预设跨界及速览共用新目录；保留仅跨界及原有战后传送流程。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
