@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.12.0.0",
+    "AssemblyVersion": "1.12.0.1",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.0/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.0/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.0/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.1/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.1/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.1/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797892591,
-    "Changelog": "- 施工计数窗口显示实际施工服务器、地图及分线，例如拂晓之间-萨维奈岛。\n- 施工助手、历史记录及操作记录显示原始施工地点，支持按地图名称搜索。\n- 联机分享附带施工地点，多地点房间汇总支持悬停查看地点列表。\n- 保留原有施工计数及换图重置逻辑。",
+    "LastUpdate": 1797898051,
+    "Changelog": "- 取消施工助手本地进度45分钟过期清理，同轮已确认数量长期保留。\n- 取消施工计数恢复缓存、施工交接码及已导入进度24小时有效期限。\n- 施工计数悬浮窗与施工助手新增清除本轮功能，本机监控支持逐条清除此存档，均需二次确认。\n- 清除时同步处理本地进度、累计次数与恢复缓存，保留其他轮次、已归档施工结果及联机房间总数。\n- 保留服务器、地图、分线及CD轮次隔离和换图重置机制。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
