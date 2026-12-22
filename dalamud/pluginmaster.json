@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.12.0.1",
+    "AssemblyVersion": "1.12.0.2",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.1/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.1/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.1/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.2/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.2/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.2/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1797898051,
-    "Changelog": "- 取消施工助手本地进度45分钟过期清理，同轮已确认数量长期保留。\n- 取消施工计数恢复缓存、施工交接码及已导入进度24小时有效期限。\n- 施工计数悬浮窗与施工助手新增清除本轮功能，本机监控支持逐条清除此存档，均需二次确认。\n- 清除时同步处理本地进度、累计次数与恢复缓存，保留其他轮次、已归档施工结果及联机房间总数。\n- 保留服务器、地图、分线及CD轮次隔离和换图重置机制。",
+    "LastUpdate": 1797900141,
+    "Changelog": "- 修复施工计数原地意外清零：本地累计与 Bear/Nest CD 轮次解耦，按实际服务器、地图、分线及对应 S 怪校准。\n- 默认使用本地施工计数，断线、重启或插件更新后恢复，不按时间清理。\n- 确认本地出货后归档并清零；达到 300 次未出货时提醒「300次还没出货，G了！」，保留数量并继续累计。\n- 施工计数新增查看历史数量，记录地点、目标、各项数量、起止时间及归档原因；出货、换图或手动清除前保留历史。\n- 跨界传送默认启用兼容引擎，首次升级自动勾选，保留原生回退及目标核验。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
