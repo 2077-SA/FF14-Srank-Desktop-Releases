@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.12.0.7",
+    "AssemblyVersion": "1.12.0.8",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.7/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.7/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.7/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.8/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.8/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.8/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1798082453,
-    "Changelog": "- 修复聊天、招募识别的ET无法自动进入速览列表的问题；新旧速览统一显示已生效和待确认预约，无需重新输入。\n- 新增待确认预约的一键确认、忽略入口；新增预约时自动展开新版ET列表，收起状态也显示倒计时与待确认提示。\n- 聊天链接异常不影响速览确认；手动和识别预约自动去重，保留现场核验与冲突确认保护。",
+    "LastUpdate": 1798085679,
+    "Changelog": "- 修复本图聊天 ET 接收和速览同步，兼容 ET0935 等紧凑时间与聊天装饰；避免桥接快照暂未就绪时丢失消息。\n- 新旧速览收起与展开状态均显示目标 ET、倒计时和核验中状态；通过本地气息或本机 S 怪目击辅助核验，保留跨服、地图、分线与频道保护。\n- 加强同一现场的聊天补读以及本人怪物狩猎招募重试；待确认预约先同步到速览，不依赖原生聊天链接。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
