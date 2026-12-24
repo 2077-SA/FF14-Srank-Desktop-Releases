@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.12.0.3",
+    "AssemblyVersion": "1.12.0.4",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.3/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.3/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.3/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.4/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.4/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.4/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1798071901,
-    "Changelog": "- 独立物品触发助手授权期限从10分钟延长至999小时。\n- 取消独立丢弃100次固定上限，按预设次数及实际可用库存执行。\n- 解除丢弃间隔固定上限，支持自定义间隔（最低1秒）；盐和光独立丢弃支持自定义次数。\n- 保留进闸核验、确认出货停止、指定材料及实际背包变化核验；自动施工按对应S怪触发条件执行。",
+    "LastUpdate": 1798074253,
+    "Changelog": "- 优化得到宽恕的炫学默认传送点为图姆拉村，适用于主监控室快捷传送与施工预设。\n- 未解锁图姆拉村时自动选用其他已解锁水晶；精确坐标寻路仍按距离选择传送点。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
