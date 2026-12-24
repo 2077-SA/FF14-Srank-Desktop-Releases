@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.12.0.4",
+    "AssemblyVersion": "1.12.0.5",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.4/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.4/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.4/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.5/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.5/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.5/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1798074253,
-    "Changelog": "- 优化得到宽恕的炫学默认传送点为图姆拉村，适用于主监控室快捷传送与施工预设。\n- 未解锁图姆拉村时自动选用其他已解锁水晶；精确坐标寻路仍按距离选择传送点。",
+    "LastUpdate": 1798077020,
+    "Changelog": "- 修复本人发送的 ET 喊话偶尔漏读，优化原始聊天内容解析及同一现场短时缓存。\n- 补充本人已发布的怪物狩猎招募 ET 读取，不再完全依赖招募板刷新事件。\n- 保留同服、同图、同分线、本地气息及招募补读手动确认保护。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
