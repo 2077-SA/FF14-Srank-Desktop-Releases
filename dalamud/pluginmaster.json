@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.12.0.5",
+    "AssemblyVersion": "1.12.0.6",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.5/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.5/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.5/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.6/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.6/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.6/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1798077020,
-    "Changelog": "- 修复本人发送的 ET 喊话偶尔漏读，优化原始聊天内容解析及同一现场短时缓存。\n- 补充本人已发布的怪物狩猎招募 ET 读取，不再完全依赖招募板刷新事件。\n- 保留同服、同图、同分线、本地气息及招募补读手动确认保护。",
+    "LastUpdate": 1798081059,
+    "Changelog": "- 本地气息后以1秒间隔监听ET，新增原生聊天记录增量补读，优化本人喊话和纯数字ET识别。\n- 每秒处理招募接收队列和本人招募；已打开的怪物狩猎或全部招募板按10秒间隔请求刷新。\n- 新增实时监听状态与识别计数，保留同服、同图、同分线、气息核验、补读手动确认及去重保护。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
