@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.12.0.14",
+    "AssemblyVersion": "1.12.0.15",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.14/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.14/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.14/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.15/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.15/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.15/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1798270133,
-    "Changelog": "- 跨界传送兜底：找不到有效都市传送网或导航接驳失败时，使用已解锁主城大水晶普通传送，核验抵达后继续跨界。\n- 水晶交互优化：大水晶进入 11 米范围即可停止寻路；通过已核验的同组小水晶接驳大水晶，优先交互范围边缘。\n- 出货详情地图点击修复：收起、展开、历史翻阅均支持手动规划前往；旧会话、过期、已死亡记录可手动前往已核验坐标，实时带车和自动排车资格不变。\n- 保留原生区服、地图、分线、费用校验及防重复提交保护。",
+    "LastUpdate": 1798271148,
+    "Changelog": "- 聊天 ET 识别增强：支持正文内的小写紧凑时间及前后文字、紧贴标点的 ET。例如：辛苦大家：et2120 感谢各位。\n- 区服语义校验：明确 ET 后的感谢语含外服名称时，仅在已核验本地场景下允许手动确认；目标外服、错误地图及不明确数字仍拦截。\n- 本地识别诊断：可选采样显示服务器、地图与小队来源拦截原因，聊天样本仅存本机内存，不上传。\n- 保留上一版跨界传送兜底、水晶交互距离优化及出货详情地图手动规划修复。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
