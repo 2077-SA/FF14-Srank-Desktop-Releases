@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.12.0.16",
+    "AssemblyVersion": "1.12.0.17",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.16/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.16/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.16/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.17/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.17/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.17/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1798278121,
-    "Changelog": "- 主监控室：有效 Sonar 出货时显示暖橙色闪烁提醒，当前筛选范围内的 S 怪优先置顶；可关闭置顶，点击查看对应雷达详情。\n- 出货详情：全部大区与陆行鸟、莫古力、猫小胖、豆豆柴按钮，收起、展开、历史翻阅共用筛选，切换后不保留旧地图选择。\n- 状态独立筛选：存活报告、已死亡、未确认分别查看，关闭历史后恢复实时状态。\n- 出货时间：独立时间列及首次出货播报时间持久化；重复播报及死亡通知不会覆盖首次时间，死亡单独记录，只有死亡播报时出货时间未知。\n- 保留上一版本 ET 正文识别、跨界传送兜底和手动地图规划等修复。",
+    "LastUpdate": 1798279278,
+    "Changelog": "- 主监控室顶部新增常驻「Sonar 出货置顶」开关，无出货时也能直接切换，默认开启并保存设置。\n- 关闭置顶后恢复原有排序，仍保留 Sonar 出货闪烁提醒；顶部与详情中的开关同步。\n- 保留上一版四大区切换、存活／已死亡／未确认筛选及首次出货播报时间持久化。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
