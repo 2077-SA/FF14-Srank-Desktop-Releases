@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.12.0.10",
+    "AssemblyVersion": "1.12.0.11",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.10/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.10/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.10/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.11/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.11/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.11/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1798252943,
-    "Changelog": "- 重构山谢亚 FATE 面板，突出毫秒级完成时间、距今时长、持续时间及本机确认结果；最近击杀与本地结果独立分页。\n- 新增本机触发失败记录，保存区服、分线、触发进度和时间，支持鼠标悬停预览及右键查看详情。\n- 狭缝、农怪、采集和丢弃目标支持触发失败时向现有联机房间播报；可分别控制发送和接收，离线仍保留本地记录。\n- 狭缝大区排点新增独立列表总览，保留地图模式，支持四大区及全国服筛选、仅本服、按进度升降序排序。\n- 狭缝候选点及坐标支持原生地图插旗、右键带车邀请，准确区分服务器和分线。",
+    "LastUpdate": 1798261737,
+    "Changelog": "- 修复国服全国服合并选服目录中重复服务器名称导致的跨界卡在选服阶段的问题。\n- 优化兼容引擎接管：优先接驳当前主城大水晶，按已核验的目标世界 ID 提交；原生列表关闭后才允许接管。\n- 增加跨界防重复提交和异常状态提示，保留原生手动选服。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
