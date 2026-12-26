@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.12.0.11",
+    "AssemblyVersion": "1.12.0.13",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.11/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.11/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.11/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.13/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.13/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.13/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1798261737,
-    "Changelog": "- 修复国服全国服合并选服目录中重复服务器名称导致的跨界卡在选服阶段的问题。\n- 优化兼容引擎接管：优先接驳当前主城大水晶，按已核验的目标世界 ID 提交；原生列表关闭后才允许接管。\n- 增加跨界防重复提交和异常状态提示，保留原生手动选服。",
+    "LastUpdate": 1798267477,
+    "Changelog": "- Bear 实时直连升级：WebSocket 优先，支持服务端心跳、分片、重复事件合并、断线重连和 HTTP 长轮询自动兜底；明确拒绝访问时停止。保留手动启用开关。\n- 优化进图与排点：静态点位目录缓存 24 小时，按实际区服、怪物和分线隔离点位更新；同轮次已核验缓存优先预览，实时状态仍由 HTTP 核验。\n- 奥山与出货详情新增和狭缝一致的带车邀请，严格核验角色所在服务器；六套本服/跨服带车宏可自定义保存。\n- 出货详情收起与展开均支持单击地图规划前往、右键带车；失效或已死亡报告不会触发操作。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
