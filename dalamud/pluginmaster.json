@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.12.0.20",
+    "AssemblyVersion": "1.12.0.21",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.20/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.20/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.20/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.21/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.21/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.21/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1798335231,
-    "Changelog": "- 施工计数器在确认离开施工地图、服务器或分线后自动收起，取消旧地点待弹窗请求；下一次真实施工正常弹出。\n- 修复推荐水晶链接跨服失效：重新核验当前角色、服务器、已解锁水晶及实时费用。经典和简洁样式的水晶统一为可点击传送链接，未核验时不输出伪链接。\n- 进图候选排点全面重构为出货详情式地图弹窗，显示候选编号和坐标。地图及列表单击插旗、双击核验后寻路。预览和后台核验更新同一窗口。\n- 更新后自由选择仅地图或地图加一次最终候选聊天播报，预览、重试不重复打印；可在设置中修改。关闭聊天不影响插旗和寻路。",
+    "LastUpdate": 1798338807,
+    "Changelog": "- 进图候选详情顶部显示当前进闸进度、百分比及预计强制时间，按服务器、地图、分线和轮次核验。\n- 可独立折叠候选列表，也可收起整个详情至标题栏；保留地图点位、单击插旗和双击寻路，记忆窗口位置及折叠状态。\n- 新版及经典速览新增进图候选详情入口，点击展开当前地图的有效候选，不重复聊天播报。\n- 升级后可选自动弹窗、弹窗加一次最终候选聊天播报或仅聊天链接；寻路状态跟随实际任务，显示真实抵达、取消及失败。\n- 新增 Bear 过去 5 小时尝试总数及最后尝试时间，只读查询当前核验轮次，支持 Unix 秒小数及零次数缺失时间字段。详情收起时暂停底图绘制和尝试记录刷新，不影响后台核验或寻路。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
