@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.12.0.26",
+    "AssemblyVersion": "1.12.0.27",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.26/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.26/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.26/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.27/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.27/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.27/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1798357448,
-    "Changelog": "- 默语统一使用游戏原生方块 FS 标志，默认蓝色，保留自定义颜色。\n- Nest 的 S / SS 出货播报显示中文地图、可点击的原生坐标、血量和首次出货时间。点击【出货详情】查看对应记录，点击【自动前往】按现有追踪设置传送和寻路。\n- Nest 与 Sonar 共用死亡播报模板。Nest 显示核验的击杀时间，Sonar 标注收到播报的估算时间。\n- 加强分线、出货轮次、过期和死亡检查。Windows API 15 构建及自动化回归测试通过，尚未在游戏内实测。",
+    "LastUpdate": 1798360285,
+    "Changelog": "- 修复出货聊天里的【自动前往】。Nest 和 Sonar 先提交路线，原生地图预览失败也能继续。切图读条时保留有效的 Nest 链接，任务冲突时提示原因。\n- Bear 和 Nest 报告同一次击杀时只播报一次。不同服务器、地图和分线分别判断。\n- 右键支持施工的 S 怪，选择【单独施工 · 前往并执行一次】。完成一轮后原地结束，保留原有预设和循环设置。\n- Windows 构建和自动化回归测试通过，尚未在游戏内实测。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
