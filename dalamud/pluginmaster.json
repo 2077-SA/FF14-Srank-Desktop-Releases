@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.12.0.19",
+    "AssemblyVersion": "1.12.0.20",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.19/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.19/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.19/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.20/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.20/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.20/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1798329503,
-    "Changelog": "- 新版 UI 成为默认主监控室，升级后一次性切换钛金灰配色。经典布局与其他主题仍可手动切换，后续用户选择不会被重置。\n- 主监控室顶部新增出货聊天配置按钮，支持展开、预览与保存。保留极简、推荐、完整、静默预设及原有配置；首次未配置用户仍可使用引导。\n- 奥山与出货带车默认使用“不出ss准备解散下一站【服务器】<flag>”，支持 /sh 与 /y 双频道间隔约 1 秒。本服／跨服自定义宏保留，狭缝不变。",
+    "LastUpdate": 1798335231,
+    "Changelog": "- 施工计数器在确认离开施工地图、服务器或分线后自动收起，取消旧地点待弹窗请求；下一次真实施工正常弹出。\n- 修复推荐水晶链接跨服失效：重新核验当前角色、服务器、已解锁水晶及实时费用。经典和简洁样式的水晶统一为可点击传送链接，未核验时不输出伪链接。\n- 进图候选排点全面重构为出货详情式地图弹窗，显示候选编号和坐标。地图及列表单击插旗、双击核验后寻路。预览和后台核验更新同一窗口。\n- 更新后自由选择仅地图或地图加一次最终候选聊天播报，预览、重试不重复打印；可在设置中修改。关闭聊天不影响插旗和寻路。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
