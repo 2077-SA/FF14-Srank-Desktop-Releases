@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.12.0.22",
+    "AssemblyVersion": "1.12.0.23",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.22/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.22/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.22/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.23/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.23/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.23/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1798347922,
-    "Changelog": "- 修复普通传送抵达主城后跨界衔接：分开核验已抵达与水晶交互距离，落点稍远时仅短距离寻路接驳，不再次扣费传送。\n- 原生传送状态迟到时核验原请求；水晶边缘交互失败时有限靠近重试，明确反馈无法继续的原因。\n- 全面检查 Nest 排点读取链路，区分 HTTP 401/403/429、网络和数据格式异常。独立地图、后台核验和挂机推荐共用退避，尊重 Retry-After，恢复时只允许一个探测请求。\n- Nest 暂不可用时保留静态底图与坐标，不将旧候选或排除记录作为实时证据；双源模式的 Bear 独立读取不受影响，Nest CD 与点位接口分开处理。正常时保持 5 秒刷新。\n- 自动回归及 Windows 构建通过。实际 Nest 端点授权恢复及游戏内操作仍需验证。",
+    "LastUpdate": 1798349852,
+    "Changelog": "- Nest 独立地图、进图候选和挂机推荐按需共用全服排点快照，自动刷新间隔调整为 60 秒。计时同步优先复用排点响应。\n- 按服务器、地图、分线和本轮时间核对 A/B 记录，重复读取同一快照不会算作两次独立核验。\n- Nest 请求统一错峰，遇到访问拒绝或限流时显示等待时间，手动刷新也遵守暂停和 Retry-After。Bear 保留独立核验。\n- 已通过 Windows 构建与离线回归测试，尚未实测游戏内效果或确认 Nest 服务器已恢复访问。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
