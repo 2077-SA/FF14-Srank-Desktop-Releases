@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.12.0.28",
+    "AssemblyVersion": "1.12.0.30",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.28/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.28/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.28/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.30/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.30/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.30/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1798365369,
-    "Changelog": "- 跨服和同城传送支持就近寻找都市水晶，确认可交互后再接驳。同城寻路可以在都市传送网窗口停止。自动接驳需要 Lifestream 和已选择的导航插件。\n- 修复玩家在聊天栏发送坐标时漏推荐水晶的问题。支持单个地图链接、集合喊话和带狩猎地图名的文字坐标，点击水晶可在当前服传送。\n- 主监控室顶部新增【死亡播报】开关，默认开启并记住选择。关闭后保留出货通知、死亡核验、排车和 Sonar 原始消息。\n- Windows 构建和自动化回归测试通过，尚未在游戏内实测。",
+    "LastUpdate": 1798373810,
+    "Changelog": "- 主监控室顶部新增【Bear 独立出货监听】开关，默认关闭，可独立于 CD 和排点数据源使用；悬停查看连接状态。Bear 聊天播报可单独调整。\n- Bear S 怪出货监听复用已有 WebSocket / HTTP 长轮询，无需安装 Sonar 插件。仅独立监听时不触发 Bear CD 和排点读取。Bear 没有坐标的报告仅提示，SS 仍主要由 Nest 核验。\n- Nest 和 Bear 的有效出货同步主监控室、雷达、出货详情及符合条件的排车预备列表。多源合并，保留首次出货时间；过期不等于死亡，独立监听不会自动确认车序。\n- Windows 构建及自动化回归通过，游戏内行为尚待实测。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
