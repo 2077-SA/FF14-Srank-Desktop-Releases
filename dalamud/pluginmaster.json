@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.12.0.27",
+    "AssemblyVersion": "1.12.0.28",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.27/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.27/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.27/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.28/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.28/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.28/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1798360285,
-    "Changelog": "- 修复出货聊天里的【自动前往】。Nest 和 Sonar 先提交路线，原生地图预览失败也能继续。切图读条时保留有效的 Nest 链接，任务冲突时提示原因。\n- Bear 和 Nest 报告同一次击杀时只播报一次。不同服务器、地图和分线分别判断。\n- 右键支持施工的 S 怪，选择【单独施工 · 前往并执行一次】。完成一轮后原地结束，保留原有预设和循环设置。\n- Windows 构建和自动化回归测试通过，尚未在游戏内实测。",
+    "LastUpdate": 1798365369,
+    "Changelog": "- 跨服和同城传送支持就近寻找都市水晶，确认可交互后再接驳。同城寻路可以在都市传送网窗口停止。自动接驳需要 Lifestream 和已选择的导航插件。\n- 修复玩家在聊天栏发送坐标时漏推荐水晶的问题。支持单个地图链接、集合喊话和带狩猎地图名的文字坐标，点击水晶可在当前服传送。\n- 主监控室顶部新增【死亡播报】开关，默认开启并记住选择。关闭后保留出货通知、死亡核验、排车和 Sonar 原始消息。\n- Windows 构建和自动化回归测试通过，尚未在游戏内实测。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
