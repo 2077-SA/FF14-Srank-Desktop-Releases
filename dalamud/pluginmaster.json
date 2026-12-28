@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.12.0.44",
+    "AssemblyVersion": "1.12.0.45",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.44/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.44/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.44/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.45/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.45/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.45/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1798488882,
-    "Changelog": "- 精简智能排车：移除自动创建招募、原生招募预览、青魔锁位、招募留言及最低装等预设，清理相关后台执行逻辑与配置。\n- 保留加入车序、现有本服狩猎招募查询与申请加入小队、招募板 ET 监听、倒计时宏及 Sonar/Bear/Nest 监听。\n- 游戏原生手动开招募不受影响；旧版自动招募配置将不再读取。\n- Windows 完整编译、7 项自动回归以及新增移除功能检查通过；游戏内运行尚未验证。",
+    "LastUpdate": 1798493757,
+    "Changelog": "- 主监控室新增独立进闸提醒面板：天气/月相/ET、采集、钓鱼共 14 只 S 怪，支持逐只选择及全选、清空。默认关闭。\n- 支持现实时间提前 1–120 分钟、本服或监控室已选区服及版本；默认 15 分钟，按服务器、分线、轮次去重，遵循全局静默模式。提醒仅表示 CD 开窗，实际前置仍需满足。\n- 修复物品触发助手停止后无法重新启动：停止后只核验最后一次分堆或丢弃，确认后恢复启动；无法唯一确认时提供人工核对及重新核验入口，库存不足可调整次数。\n- Windows 完整编译及八套自动回归通过；游戏内实际操作尚未验证。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
