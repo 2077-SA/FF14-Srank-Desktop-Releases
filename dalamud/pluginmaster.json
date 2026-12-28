@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.12.0.41",
+    "AssemblyVersion": "1.12.0.42",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.41/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.41/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.41/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.42/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.42/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.42/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1798483828,
-    "Changelog": "- 重构智能排车工作台：放大实时出货表格，固定表头，集中监听授权、喊话模板和死亡管理；保留现有数据源、倒计时与车序操作。\n- 新增原生怪物狩猎招募：默认仅当前服务器招募，支持保存自定义内容、最低装等531（可调整）、预留青魔专位、原生预览与一键开招募。\n- 拆分加入车序和加入小队：车序使用实际确认状态与已核验出货；小队搜索同服狩猎招募，匹配怪名和原生详情后提交游戏入队请求，未匹配时保留人工核对。\n- 修复三源出货重复：连续存活的同服同图同线 S 怪合并，保留首次时间、来源和车序关联，Nest 时间更新不生成重复行；其他分线、SS 和已确认死亡轮次严格隔离。\n- Windows 完整编译及自动回归通过；原生游戏招募、入队与实时界面仍需实际游戏内验证。",
+    "LastUpdate": 1798485027,
+    "Changelog": "- 修复本服怪物狩猎一键招募卡在编辑窗口：使用正确的原生开始招募按钮，支持继续已打开的普通狩猎草稿。\n- 修复青魔锁位：打开原生职业选择窗口，清除默认职业、选中青魔并确认，核验单个空闲青魔位后才提交。\n- 修复自定义装等同步，核验原生留言、本服限制和招募条件，默认最低装等仍为531。\n- 使用游戏实际招募状态确认结果；条件不一致、超时或游戏弹出确认时保留草稿并提示，不重复提交。\n- Windows 完整编译与7项自动回归通过；原生招募、锁位和自定义装等仍需在游戏内验证。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
