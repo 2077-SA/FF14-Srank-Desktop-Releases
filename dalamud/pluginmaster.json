@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.12.0.32",
+    "AssemblyVersion": "1.12.0.33",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.32/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.32/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.32/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.33/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.33/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.33/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1798378574,
-    "Changelog": "- 主监控室、排车工作台和数据源设置新增【出货监听范围】。Bear / Nest 共用版本（2.0–7.0）、四大区和小区多选，默认全选，支持清空、全选及保存。\n- 本地筛选同步游戏聊天、实时雷达、出货详情、置顶与排车预备列表；范围外报告不提示。保留已确认车序、历史及明确死亡核验，CD、排点和 Sonar 不变。\n- Windows 构建及自动化回归通过，游戏内行为尚待实测。",
+    "LastUpdate": 1798420066,
+    "Changelog": "- 统一出货聊天：FS【Bear】Rank S: 【服务器】怪物名 地图坐标 【自动前往】；Nest 同样首字母大写，SS 显示 Rank SS:。保留聊天个性化配置。\n- 双源监听时仅聊天最多等待 2 秒，同一轮次且世界、地图、分线及坐标一致则标注【Bear+Nest】。迟到的交叉报告更新实时列表和出货详情，已播过的有效坐标不重复播报。单源不额外等待。\n- Windows 构建及自动化回归通过，游戏内行为尚待实测。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
