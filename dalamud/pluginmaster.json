@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.12.0.38",
+    "AssemblyVersion": "1.12.0.39",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.38/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.38/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.38/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.39/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.39/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.39/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1798457711,
-    "Changelog": "- 招募板 ET 后台监听：本图气息核验后，可在招募板未打开时尝试通过原生狩猎分类后台刷新数据，15 秒限频及失败退避；保留区服、分线、时间和歧义校验，可在 ET 设置关闭。\n- 战斗联动自动恢复：脱战且 SS 本体和前置活动核验通过后，自动回收 Fusion 自有 RSR / AE / BossMod 联动；已有有效前往请求可自动等待、重新核验并续接，不重复提交传送或强制取消外部任务。\n- 都市传送网接驳：小水晶传送至大水晶后，独立确认抵达、等待状态稳定，并自动靠近至有效交互范围；不要求站在水晶脚下，避免重复付费传送。\n- Windows 编译及自动回归通过，游戏内实际行为尚待验证。",
+    "LastUpdate": 1798462964,
+    "Changelog": "- 重构设置导航：六个清晰可点击的分类按钮与32个独立设置子页，按用途归类，当前分类高亮，搜索和导航保持可见。\n- 全局设置搜索：补齐静默、Bear/Nest 独立监听、进图候选、招募板后台 ET、巡回飞行等关键词，支持中文、英文、简称和模糊匹配，保留原搜索词，常用选项可滚动定位。\n- 常用功能重新归位：分开 CD 数据和出货监听、聊天 ET 和招募板确认、出货聊天和寻路、SS 点位和巡回飞行。既有配置、授权及独立窗口保留。\n- Windows 完整编译、设置页入口检查和自动回归通过；实际游戏内渲染尚待验证。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
