@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.12.0.36",
+    "AssemblyVersion": "1.12.0.37",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.36/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.36/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.36/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.37/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.37/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.37/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1798430081,
-    "Changelog": "- 智能排车实时血量/人数：读取已运行 Sonar 的本机缓存（正常每秒、低占用每2秒）；严格匹配服务器、地图、分线、怪名、本轮报告，Nest 血量兜底，未知人数不猜测。\n- 排车工作台显示血量、人数、收到至今，支持低血量与人数排序，保留确认车序、备注、导航和死亡核验。\n- 飞行设置新增多智兽、阿姆斯特朗、狭缝、厌忌之人 奇里格、夺心魔单点/多点保持坐骑；前三只仅候选点寻路，后两只支持实验低空巡回，仍保留原有触发条件和正式驻留。\n- Bear 独立监听升级后关闭一次，允许玩家手动开启并保存偏好；Sonar 同时启用时提醒避免重复播报。Bear CD/排点及 Nest 监听不变。\n- Sonar、Bear、Nest 本地出货与死亡播报共享去重记录，社区播报最多等待2秒，保留首条有效消息；同轮、区服、地图、分线、坐标核验后去重，不隐藏玩家频道，不合并无法核验的分线。\n- Windows 编译及自动回归通过，游戏内行为尚待实测。",
+    "LastUpdate": 1798432340,
+    "Changelog": "- 主监控室顶部新增「静默模式（仅监控）」：暂停 Fusion 自动聊天播报、自动弹窗和提示音，默认关闭，记忆玩家选择。\n- Sonar、Bear、Nest 监听及出货/死亡列表、CD、排点、计数和历史记录保持更新；关闭静默恢复原有提醒配置。\n- 保留手动打开详情、待确认 ET、手动操作及必要的安全提示；不强制隐藏未核验的第三方原始消息或玩家聊天。\n- Windows 完整编译及六套自动回归通过，游戏内行为尚待实测。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
