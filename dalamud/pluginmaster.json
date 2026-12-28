@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.12.0.35",
+    "AssemblyVersion": "1.12.0.36",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.35/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.35/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.35/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.36/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.36/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.36/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1798427073,
-    "Changelog": "- 巡回飞行设置面板紧凑化，保留现有功能。普通候选点寻路可分单点、多点设置到达后保持坐骑，出货 S/SS 寻路及排车不受影响。\n- 已支持的宠物踩点施工可分别设置单点与多点保持坐骑，低空飞越为默认关闭的实验选项；实验未出气不计入确认失败记录。\n- 联机房间所有条件合计达标后，自动等待5秒气息核验；未检测到气息则独立归档为联机失败，同一房间/CD轮次防重复，不清零或增加个人失败次数。断线或切换地图时暂停判定。\n- Windows 构建及自动化回归通过，游戏内行为尚待实测。",
+    "LastUpdate": 1798430081,
+    "Changelog": "- 智能排车实时血量/人数：读取已运行 Sonar 的本机缓存（正常每秒、低占用每2秒）；严格匹配服务器、地图、分线、怪名、本轮报告，Nest 血量兜底，未知人数不猜测。\n- 排车工作台显示血量、人数、收到至今，支持低血量与人数排序，保留确认车序、备注、导航和死亡核验。\n- 飞行设置新增多智兽、阿姆斯特朗、狭缝、厌忌之人 奇里格、夺心魔单点/多点保持坐骑；前三只仅候选点寻路，后两只支持实验低空巡回，仍保留原有触发条件和正式驻留。\n- Bear 独立监听升级后关闭一次，允许玩家手动开启并保存偏好；Sonar 同时启用时提醒避免重复播报。Bear CD/排点及 Nest 监听不变。\n- Sonar、Bear、Nest 本地出货与死亡播报共享去重记录，社区播报最多等待2秒，保留首条有效消息；同轮、区服、地图、分线、坐标核验后去重，不隐藏玩家频道，不合并无法核验的分线。\n- Windows 编译及自动回归通过，游戏内行为尚待实测。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
