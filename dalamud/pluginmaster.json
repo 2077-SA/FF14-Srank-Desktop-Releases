@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.12.0.39",
+    "AssemblyVersion": "1.12.0.40",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.39/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.39/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.39/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.40/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.40/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.40/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1798462964,
-    "Changelog": "- 重构设置导航：六个清晰可点击的分类按钮与32个独立设置子页，按用途归类，当前分类高亮，搜索和导航保持可见。\n- 全局设置搜索：补齐静默、Bear/Nest 独立监听、进图候选、招募板后台 ET、巡回飞行等关键词，支持中文、英文、简称和模糊匹配，保留原搜索词，常用选项可滚动定位。\n- 常用功能重新归位：分开 CD 数据和出货监听、聊天 ET 和招募板确认、出货聊天和寻路、SS 点位和巡回飞行。既有配置、授权及独立窗口保留。\n- Windows 完整编译、设置页入口检查和自动回归通过；实际游戏内渲染尚待验证。",
+    "LastUpdate": 1798473420,
+    "Changelog": "- 加强招募板 ET 识别及导入：补全打开、关闭招募板时的监听，识别更多简写与混合文字；明确预约自动导入，模糊或冲突预约确认，避免遗漏弹窗和重复导入。\n- 进图候选轮次恢复：Bear / Nest 与监控 CD 不一致时限频请求同步，防止旧 CD 缓存覆盖已确认的新轮次；显示灰色参考点，不将未核验点误标为零个候选或用于寻路。\n- 设置页增加招募板实时诊断，候选详情增加重新同步与数据源设置入口；保留独立数据源、静默模式及现有配置。\n- Windows 完整编译、设置页入口检查和自动回归均通过；实际游戏内招募板响应和实时排点尚待验证。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
