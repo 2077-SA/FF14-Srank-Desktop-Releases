@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.12.0.43",
+    "AssemblyVersion": "1.12.0.44",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.43/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.43/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.43/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.44/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.44/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.44/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1798486737,
-    "Changelog": "- 修复一键开招募最后一步：核验条件后调用原生招募编辑窗口的提交入口，不再依赖按钮事件监听者匹配。\n- 按原生开始招募按钮的可见、可用状态及文字定位，保留青魔锁位、自定义装等与本服招募设置。\n- 排车页面显示招募进度与具体诊断；通过游戏招募状态及新招募ID确认结果，避免重复提交和覆盖已有招募。\n- Windows完整编译与7项自动回归通过；实际游戏内招募提交仍需验证。",
+    "LastUpdate": 1798488882,
+    "Changelog": "- 精简智能排车：移除自动创建招募、原生招募预览、青魔锁位、招募留言及最低装等预设，清理相关后台执行逻辑与配置。\n- 保留加入车序、现有本服狩猎招募查询与申请加入小队、招募板 ET 监听、倒计时宏及 Sonar/Bear/Nest 监听。\n- 游戏原生手动开招募不受影响；旧版自动招募配置将不再读取。\n- Windows 完整编译、7 项自动回归以及新增移除功能检查通过；游戏内运行尚未验证。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
