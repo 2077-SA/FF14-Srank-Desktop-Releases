@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.12.0.37",
+    "AssemblyVersion": "1.12.0.38",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.37/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.37/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.37/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.38/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.38/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.38/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1798432340,
-    "Changelog": "- 主监控室顶部新增「静默模式（仅监控）」：暂停 Fusion 自动聊天播报、自动弹窗和提示音，默认关闭，记忆玩家选择。\n- Sonar、Bear、Nest 监听及出货/死亡列表、CD、排点、计数和历史记录保持更新；关闭静默恢复原有提醒配置。\n- 保留手动打开详情、待确认 ET、手动操作及必要的安全提示；不强制隐藏未核验的第三方原始消息或玩家聊天。\n- Windows 完整编译及六套自动回归通过，游戏内行为尚待实测。",
+    "LastUpdate": 1798457711,
+    "Changelog": "- 招募板 ET 后台监听：本图气息核验后，可在招募板未打开时尝试通过原生狩猎分类后台刷新数据，15 秒限频及失败退避；保留区服、分线、时间和歧义校验，可在 ET 设置关闭。\n- 战斗联动自动恢复：脱战且 SS 本体和前置活动核验通过后，自动回收 Fusion 自有 RSR / AE / BossMod 联动；已有有效前往请求可自动等待、重新核验并续接，不重复提交传送或强制取消外部任务。\n- 都市传送网接驳：小水晶传送至大水晶后，独立确认抵达、等待状态稳定，并自动靠近至有效交互范围；不要求站在水晶脚下，避免重复付费传送。\n- Windows 编译及自动回归通过，游戏内实际行为尚待验证。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
