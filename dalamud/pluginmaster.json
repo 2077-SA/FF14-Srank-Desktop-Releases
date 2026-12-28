@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.12.0.34",
+    "AssemblyVersion": "1.12.0.35",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.34/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.34/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.34/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.35/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.35/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.35/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1798421596,
-    "Changelog": "- 预设、站点和单独施工启动时，提示本机近30分钟同服、同怪、同分线、同一CD轮次的最近失败尝试，不阻止启动。\n- 本机触发失败记录更名为触发尝试记录，独立显示 Bear 过去5小时尝试总数及最后尝试时间，与进图候选共用缓存；Nest独立模式不请求Bear。\n- 已完成施工核验失败自动归档，避免重复写入；取消、传送失败、材料不足和单纯天气窗口结束不计为失败，不自动向Bear提交。\n- Windows 构建及自动化回归通过，游戏内行为尚待实测。",
+    "LastUpdate": 1798427073,
+    "Changelog": "- 巡回飞行设置面板紧凑化，保留现有功能。普通候选点寻路可分单点、多点设置到达后保持坐骑，出货 S/SS 寻路及排车不受影响。\n- 已支持的宠物踩点施工可分别设置单点与多点保持坐骑，低空飞越为默认关闭的实验选项；实验未出气不计入确认失败记录。\n- 联机房间所有条件合计达标后，自动等待5秒气息核验；未检测到气息则独立归档为联机失败，同一房间/CD轮次防重复，不清零或增加个人失败次数。断线或切换地图时暂停判定。\n- Windows 构建及自动化回归通过，游戏内行为尚待实测。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
