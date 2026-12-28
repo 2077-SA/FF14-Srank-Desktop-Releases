@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.12.0.42",
+    "AssemblyVersion": "1.12.0.43",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.42/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.42/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.42/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.43/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.43/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.43/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1798485027,
-    "Changelog": "- 修复本服怪物狩猎一键招募卡在编辑窗口：使用正确的原生开始招募按钮，支持继续已打开的普通狩猎草稿。\n- 修复青魔锁位：打开原生职业选择窗口，清除默认职业、选中青魔并确认，核验单个空闲青魔位后才提交。\n- 修复自定义装等同步，核验原生留言、本服限制和招募条件，默认最低装等仍为531。\n- 使用游戏实际招募状态确认结果；条件不一致、超时或游戏弹出确认时保留草稿并提示，不重复提交。\n- Windows 完整编译与7项自动回归通过；原生招募、锁位和自定义装等仍需在游戏内验证。",
+    "LastUpdate": 1798486737,
+    "Changelog": "- 修复一键开招募最后一步：核验条件后调用原生招募编辑窗口的提交入口，不再依赖按钮事件监听者匹配。\n- 按原生开始招募按钮的可见、可用状态及文字定位，保留青魔锁位、自定义装等与本服招募设置。\n- 排车页面显示招募进度与具体诊断；通过游戏招募状态及新招募ID确认结果，避免重复提交和覆盖已有招募。\n- Windows完整编译与7项自动回归通过；实际游戏内招募提交仍需验证。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
