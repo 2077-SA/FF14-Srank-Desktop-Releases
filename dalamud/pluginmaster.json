@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.12.0.45",
+    "AssemblyVersion": "1.12.0.46",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.45/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.45/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.45/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.46/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.46/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.46/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1798493757,
-    "Changelog": "- 主监控室新增独立进闸提醒面板：天气/月相/ET、采集、钓鱼共 14 只 S 怪，支持逐只选择及全选、清空。默认关闭。\n- 支持现实时间提前 1–120 分钟、本服或监控室已选区服及版本；默认 15 分钟，按服务器、分线、轮次去重，遵循全局静默模式。提醒仅表示 CD 开窗，实际前置仍需满足。\n- 修复物品触发助手停止后无法重新启动：停止后只核验最后一次分堆或丢弃，确认后恢复启动；无法唯一确认时提供人工核对及重新核验入口，库存不足可调整次数。\n- Windows 完整编译及八套自动回归通过；游戏内实际操作尚未验证。",
+    "LastUpdate": 1798519329,
+    "Changelog": "- 排车工作台新增独立车头监听：右键指定车头，高亮原生玩家消息，支持坐标识别、自动开地图、可选本服自动跟随及 HuntAlerts IPC。默认不自动前往。\n- 加强 Sonar 原始聊天监听：保留已被其他插件处理的真实原始消息，保持 Bear / Nest 三源合并、去重与原有死亡核验。\n- 恢复一键开招募：原生怪物狩猎、仅当前服务器、普通八人小队、玩家预设留言，最低装等默认 531；无青魔锁位，提交后核验游戏真实招募状态，支持仅预览。\n- SS 点位详情、狭缝、奥山、出货详情及速览本体喊话均新增独立模板编辑入口，支持保存、恢复默认，四个 SS 小怪一键应用相同文案，保留原生可点击坐标；自动合并播报保持原行为。\n- Windows API 15 完整编译与自动回归通过，0 个编译错误，6 个既有警告。招募和游戏内界面仍需实测。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
