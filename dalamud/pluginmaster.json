@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.12.0.46",
+    "AssemblyVersion": "1.12.0.47",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.46/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.46/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.46/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.47/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.47/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.47/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1798519329,
-    "Changelog": "- 排车工作台新增独立车头监听：右键指定车头，高亮原生玩家消息，支持坐标识别、自动开地图、可选本服自动跟随及 HuntAlerts IPC。默认不自动前往。\n- 加强 Sonar 原始聊天监听：保留已被其他插件处理的真实原始消息，保持 Bear / Nest 三源合并、去重与原有死亡核验。\n- 恢复一键开招募：原生怪物狩猎、仅当前服务器、普通八人小队、玩家预设留言，最低装等默认 531；无青魔锁位，提交后核验游戏真实招募状态，支持仅预览。\n- SS 点位详情、狭缝、奥山、出货详情及速览本体喊话均新增独立模板编辑入口，支持保存、恢复默认，四个 SS 小怪一键应用相同文案，保留原生可点击坐标；自动合并播报保持原行为。\n- Windows API 15 完整编译与自动回归通过，0 个编译错误，6 个既有警告。招募和游戏内界面仍需实测。",
+    "LastUpdate": 1798520216,
+    "Changelog": "- 调整一键开招募的队长和草稿状态判断，依次设置普通小队、本服怪物狩猎、预设留言和最低装等。\n- 兼容不同布局的“开始招募”按钮，提交前核验原生控件。中断时显示具体步骤和原因，未收到游戏确认时不会重复提交。\n- Windows 编译与自动回归已通过，游戏内招募流程仍需实测。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
