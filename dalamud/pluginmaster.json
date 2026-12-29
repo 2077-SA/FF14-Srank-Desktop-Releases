@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.12.0.48",
+    "AssemblyVersion": "1.12.0.49",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.48/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.48/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.48/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.49/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.49/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.12.0.49/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1798521835,
-    "Changelog": "- 按 HuntTrainAssistant 的操作顺序重构一键招募。重开招募板后先写入留言，再选择普通小队和怪物狩猎，保留本服限制、最低装等及草稿预览。\n- 兼容两种开始招募按钮布局，取消反复加载草稿。分别提示等待操作、已点击和游戏确认，超时不会重复提交。\n- 国服 API 15 编译与自动回归已通过，实际招募效果仍需游戏内验证。",
+    "LastUpdate": 1798522765,
+    "Changelog": "- 新增 /fusionpf 招募留言，可直接在游戏宏内自定义留言，省略留言时沿用保存的预设，最低装等使用当前设置。\n- 招募流程改为独立帧更新调度，移出每秒一次的施工助手循环，保留原生窗口就绪、预设核验与提交回执保护。成功后显示实测耗时。\n- 国服 API 15 完整编译、调度检查及自动回归通过。新宏和实际提速效果仍需游戏内验证。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
