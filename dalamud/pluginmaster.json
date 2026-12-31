@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.13.0.3",
+    "AssemblyVersion": "1.13.0.4",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.3/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.3/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.3/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.4/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.4/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.4/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1798732163,
-    "Changelog": "- 恢复经典紧凑实时出货列表，支持车序、打印和寻路。\n- Nest 已核验点位支持点击传送寻路，右键发送坐标。\n- Bear 排点默认在主界面打开，保留独立窗口。\n- 已在目标水晶附近时不再重复传送。\n- 排队施工窗口适配单至三列，操作按钮自动换行。\n- 主监控室正在施工的目标柔和闪光高亮，精确区服与分线。",
+    "LastUpdate": 1798733865,
+    "Changelog": "- 新增未来天气独立窗口：全部可预测地图天气概览，显示当前天气、下一段及切换倒计时。\n- 支持单图未来 6/12/24/48/72 小时天气预报、地图搜索、版本筛选及当前地图快捷选择。\n- 新增 S 怪天气、月相与 ET 前置时间表，保留按区服 CD 重合预测。\n- 读取客户端天气概率表并本地计算，无额外 Bear/Nest 请求；特殊剧情及副本强制天气不纳入。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
