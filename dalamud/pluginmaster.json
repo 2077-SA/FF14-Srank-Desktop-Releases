@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.13.0.5",
+    "AssemblyVersion": "1.13.0.6",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.5/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.5/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.5/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.6/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.6/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.6/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1798735010,
-    "Changelog": "- 新增聊天 ET 本地时间注释：明确的 ET 自动换算为玩家电脑时区的约本地时间，跨午夜时显示日期。\n- 默认开启，支持在 ET 识别与倒计时设置中关闭；保留原生聊天内容及链接，仅本机显示，不发送消息或改变预约逻辑。",
+    "LastUpdate": 1798736203,
+    "Changelog": "- 扩展完整聊天句中的 ET 识别：感谢语、预约句、游戏内时间、E-T/E / T、中文时刻、空格及小数、AM/PM 等写法。\n- 单一明确 ET 自动附加约本地时间，按玩家系统时区换算；扩展格式的预约仍需确认，拒绝冲突时间、取消和无效格式。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
