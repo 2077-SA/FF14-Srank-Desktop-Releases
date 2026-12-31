@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.13.0.4",
+    "AssemblyVersion": "1.13.0.5",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.4/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.4/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.4/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.5/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.5/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.5/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1798733865,
-    "Changelog": "- 新增未来天气独立窗口：全部可预测地图天气概览，显示当前天气、下一段及切换倒计时。\n- 支持单图未来 6/12/24/48/72 小时天气预报、地图搜索、版本筛选及当前地图快捷选择。\n- 新增 S 怪天气、月相与 ET 前置时间表，保留按区服 CD 重合预测。\n- 读取客户端天气概率表并本地计算，无额外 Bear/Nest 请求；特殊剧情及副本强制天气不纳入。",
+    "LastUpdate": 1798735010,
+    "Changelog": "- 新增聊天 ET 本地时间注释：明确的 ET 自动换算为玩家电脑时区的约本地时间，跨午夜时显示日期。\n- 默认开启，支持在 ET 识别与倒计时设置中关闭；保留原生聊天内容及链接，仅本机显示，不发送消息或改变预约逻辑。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
