@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.13.0.2",
+    "AssemblyVersion": "1.13.0.3",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.2/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.2/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.2/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.3/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.3/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.3/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1798703271,
-    "Changelog": "- 恢复实时出货列表标题栏折叠，手动折叠不再被悬停动画或固定展开覆盖。",
+    "LastUpdate": 1798732163,
+    "Changelog": "- 恢复经典紧凑实时出货列表，支持车序、打印和寻路。\n- Nest 已核验点位支持点击传送寻路，右键发送坐标。\n- Bear 排点默认在主界面打开，保留独立窗口。\n- 已在目标水晶附近时不再重复传送。\n- 排队施工窗口适配单至三列，操作按钮自动换行。\n- 主监控室正在施工的目标柔和闪光高亮，精确区服与分线。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
