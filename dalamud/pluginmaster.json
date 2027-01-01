@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.13.0.21",
+    "AssemblyVersion": "1.13.0.22",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.21/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.21/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.21/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.22/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.22/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.22/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1798831971,
-    "Changelog": "- 速览新增每日触发统计：本地日期、成功/失败/尝试/成功率、按版本与 S 怪汇总、物品操作及可搜索历史；排除无施工依据的气息、死亡目击和房间回执。\n- 精致的自适应卡片、比例条、主题联动及日期切换；覆盖现代与传统速览。\n- 新增中文查询指令 /fusion 农场、天气、未来天气、统计、出货、SS、狭缝、挂机、排车等；支持 /srankfusion 兼容入口及一键复制宏。农场查询区分进闸、即将进闸、冷却、未核验与 G 标记，支持区服和版本筛选、复制摘要。\n- 通过完整 Windows 编译与自动回归；尚未游戏内实测。此正式版本对应源码随发行包提供。",
+    "LastUpdate": 1798833761,
+    "Changelog": "- 优化 S 怪预设与排车的连续寻路：目标坐标微变时，只要当前路径和终点仍符合最新安全距离就继续，不再无条件取消重算。\n- VN 短暂空闲持续确认 750ms 后才重试；实时安全校验及配置等待距离不放宽，违反安全范围立即停止。\n- 使用已核验的实际路线终点判断抵达；精确排点逻辑保持不变，重复等待地图链接合并，记录真实重试原因并减少对象扫描分配。\n- 通过完整 Windows 编译与自动回归；尚未游戏内实测。此正式版本对应源码随发行包提供。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
