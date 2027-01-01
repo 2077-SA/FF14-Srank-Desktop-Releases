@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.13.0.17",
+    "AssemblyVersion": "1.13.0.19",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.17/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.17/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.17/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.19/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.19/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.19/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1798814306,
-    "Changelog": "- 各都市传送网自动读取游戏原生具名的其他目的地（城门、飞艇坪等），独立分类，并支持搜索、收藏和快捷传送右键菜单。\n- 其他目的地按完整名称实际宽度安排自适应列数；较窄窗口自动换为单列，长名称及地图方向自动换行，保留普通都市水晶网格。\n- 其他目的地仅用于传送目标，不会被误作就近交互水晶、跨服起点或地图内寻路接驳点；解锁继续交由游戏及传送引擎核验。",
+    "LastUpdate": 1798820113,
+    "Changelog": "- 启动或更新重载后自动读取已加载 Sonar 的存活 S 怪缓存，恢复 2.0–7.0 有效出货、真实坐标和分线；智能排车支持手动刷新。\n- 4.0–7.0 连续预设不同 S 怪时自动授权所选车序，严格按点击顺序接力；已开始追踪的第一站直接接管，不重复传送，新播报不会打乱车序。\n- 战斗中允许即时预设，等待脱战、SS 与当前任务核验后继续；同一站去重，失效或已死亡目标跳过，手动预设不额外授权战斗、退队或解散。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
