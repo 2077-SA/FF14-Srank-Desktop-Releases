@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.13.0.15",
+    "AssemblyVersion": "1.13.0.16",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.15/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.15/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.15/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.16/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.16/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.16/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1798800369,
-    "Changelog": "- 施工计数的辅助操作默认折叠，展开后使用双列布局；计数、施工时长、达标状态及清零入口保持可见。\n- 本机施工每个项目分别达标后，即使自动施工正在运行也可手动确认清零。确认后停止当前任务并等待已提交操作与结果核验结束，再归档并清零。\n- 保留历史、施工结果、操作明细和联机房间总数；按当前角色、地点、分线和轮次严格校验，避免跨轮次误清零。",
+    "LastUpdate": 1798811599,
+    "Changelog": "- 连续丢弃提速：已核验背包变更的操作可在同一帧内有限推进，保留每次独立确认与失败保护，完成后显示实际用时。\n- 速览增加仅锁定窗口位置的按钮，不影响展开、折叠、缩放及其他交互。\n- 施工历史精简为两行，支持搜索及覆盖/叠加导入；仅保留极简施工计数，施工时长与房间经过时间并排显示。\n- 出货聊天的规划前往与最近水晶合并为一个入口，保留跨服提示；默认不打开地图，可在设置中开启。\n- SS 点位详情支持整窗折叠、记忆状态，折叠期间前置小怪血量继续记录，保留地图及喊话功能。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
