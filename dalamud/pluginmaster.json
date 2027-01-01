@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.13.0.6",
+    "AssemblyVersion": "1.13.0.12",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.6/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.6/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.6/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.12/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.12/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.12/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1798736203,
-    "Changelog": "- 扩展完整聊天句中的 ET 识别：感谢语、预约句、游戏内时间、E-T/E / T、中文时刻、空格及小数、AM/PM 等写法。\n- 单一明确 ET 自动附加约本地时间，按玩家系统时区换算；扩展格式的预约仍需确认，拒绝冲突时间、取消和无效格式。",
+    "LastUpdate": 1798791028,
+    "Changelog": "- 施工结果分开显示实际施工服务器及分线、角色原籍服务器；旧报告补显示已保存的施工地点，无法确认原籍时标记原服未知。\n- 施工条件逐项达标：超额数量不能抵消其他项目缺额，移除累计300次误报G，采集未达标离场不自动判失败，联机每轮次独立核验。\n- 历史及未完成施工数据导入支持覆盖或叠加，逐项预览、自动备份，已有施工时长和联机总数不受影响。\n- 普通及极简施工计数增加正向计时，离图、离线暂停，同轮采集回图续计，结束及清零归档时长。\n- 刚德瑞瓦等采集施工离图等待采集点CD时保留原服务器、分线及已核验轮次数量，返回后续计。\n- 连续丢弃逐帧确认并即时接续，无人为轮询等待，保留精确槽位、确认及计数去重。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
