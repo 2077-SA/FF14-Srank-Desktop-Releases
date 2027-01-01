@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.13.0.19",
+    "AssemblyVersion": "1.13.0.20",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.19/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.19/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.19/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.20/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.20/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.20/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1798820113,
-    "Changelog": "- 启动或更新重载后自动读取已加载 Sonar 的存活 S 怪缓存，恢复 2.0–7.0 有效出货、真实坐标和分线；智能排车支持手动刷新。\n- 4.0–7.0 连续预设不同 S 怪时自动授权所选车序，严格按点击顺序接力；已开始追踪的第一站直接接管，不重复传送，新播报不会打乱车序。\n- 战斗中允许即时预设，等待脱战、SS 与当前任务核验后继续；同一站去重，失效或已死亡目标跳过，手动预设不额外授权战斗、退队或解散。",
+    "LastUpdate": 1798824458,
+    "Changelog": "- S/SS 出货追踪与智能排车保留每条路线已接受的等待距离；历史出货失效时不再直飞怪物坐标，来源更新或重新规划不会静默缩短等待距离。\n- 确认本地同名 S/SS 实际位置后按实际位置调整等待点；目标位置变化或导航侵入安全范围时停止并重新规划。候选等待点增加 4m 缓冲。\n- 不改变施工排点、普通精确坐标、战后预设以及 SS 保护；通过完整 Windows 构建与回归检查，尚未游戏实测。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
