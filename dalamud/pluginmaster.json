@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.13.0.14",
+    "AssemblyVersion": "1.13.0.15",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.14/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.14/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.14/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.15/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.15/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.15/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1798794029,
-    "Changelog": "- SS 前置小怪点位在地图及坐标列表标注 Sonar 播报与本地实测的最近已知血量，实际 HP 1 或低至 1% 红色突出、死亡显示 HP 0，未获取血量不作推断。严格隔离服务器、地图、分线与当前轮次。\n- 进图候选详情在 CD 轮次冲突、核验失败或预览期间，已有参考点保留灰色样式，支持单击原生插旗、双击本地图手动直达，列表提供插旗与寻路按钮。核验继续在后台执行。\n- 未核验参考点仅支持当前服务器、地图、分线的显式手动操作，不参与自动巡回、施工、点位排除统计或额外传送；保留导航和地图安全校验。",
+    "LastUpdate": 1798800369,
+    "Changelog": "- 施工计数的辅助操作默认折叠，展开后使用双列布局；计数、施工时长、达标状态及清零入口保持可见。\n- 本机施工每个项目分别达标后，即使自动施工正在运行也可手动确认清零。确认后停止当前任务并等待已提交操作与结果核验结束，再归档并清零。\n- 保留历史、施工结果、操作明细和联机房间总数；按当前角色、地点、分线和轮次严格校验，避免跨轮次误清零。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
