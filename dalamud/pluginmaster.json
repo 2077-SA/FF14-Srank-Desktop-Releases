@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.13.0.28",
+    "AssemblyVersion": "1.13.0.29",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.28/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.28/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.28/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.29/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.29/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.29/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1798901672,
-    "Changelog": "- 新增「紫罗兰 · 雾面」全局皮肤：深墨紫背景、银紫文字、薰衣草高光，细边框与雾面渐变。\n- 主监控、速览、跨界、都市传送、出货雷达、施工计数、ET 确认及其他 Fusion 窗口统一适配。设置 → 主题与布局 → 紫罗兰 · 雾面。\n- 保留现有五款皮肤及个人配色；切换回来恢复原独立设置。保留成功、失败、警告及项目辨识颜色，不改动游戏内业务逻辑。\n- Windows 编译、文字对比度、主题持久化及既有自动回归测试通过；尚未游戏内视觉实测。对应源码随发行包提供。",
+    "LastUpdate": 1798902698,
+    "Changelog": "- 紫罗兰全局皮肤调浅：暖银灰背景、低饱和控件，淡薰衣草高光。已选紫罗兰主题自动应用，无需重新选择。\n- 完整跨界、简约跨服、预设跨界、都市传送网及目的地目录同步适配，统一选中项、收藏、路线和控件；跨界支持独立紫罗兰皮肤。\n- 原配色、主题索引、透明度设置、收藏及位置锁定保留；不改变实际传送逻辑与状态颜色。\n- Windows 完整编译、灰调/对比度、皮肤持久化及回归验证全部通过；尚未游戏内视觉实测。对应源码随版本提供。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
