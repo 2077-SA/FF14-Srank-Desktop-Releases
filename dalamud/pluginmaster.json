@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.13.0.23",
+    "AssemblyVersion": "1.13.0.24",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.23/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.23/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.23/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.24/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.24/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.24/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1798872418,
-    "Changelog": "- 布隆特斯施工：抵达候选点后等待落地、动画、导航和物品动作状态稳定 750ms，不再因一次进食动作拒绝直接结束任务。\n- 通过已核验的普通品质水煮蛋背包槽位调用原生物品使用；就绪等待最多 15 秒，提交后校验实际减少一枚及进食状态，未知结果不重复消耗、不计点。\n- 完善原生进食诊断，保留未完成点位与本轮库存核验。\n- 完整 Windows 编译、专项及既有自动回归通过；尚未游戏内实测。此正式版本对应源码随发行包提供。",
+    "LastUpdate": 1798884659,
+    "Changelog": "- Nest / Bear+Nest S 怪播报增加主监控室当前已核验的出货进度，严格匹配服务器、地图、轮次与分线，并与血量区分。\n- 新增 /fusion 80S、90S、100S 和 高进度 查询宏，支持本服、本大区、指定大区与版本筛选、搜索、进度排序和摘要复制。100S 只列已到强制窗口的 S 怪。\n- 加固异常 CD、延迟旧播报、来源与地图冲突检查；搜索仅在结果或关键词变化时重新计算。覆盖全部 47 只 S 怪的专项回归。\n- 完整 Windows 编译、专项及既有自动回归通过；尚未游戏内实测。此正式版本对应源码随发行包提供。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
