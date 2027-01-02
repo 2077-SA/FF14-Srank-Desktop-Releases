@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.13.0.25",
+    "AssemblyVersion": "1.13.0.26",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.25/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.25/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.25/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.26/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.26/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.26/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1798887803,
-    "Changelog": "- 都市传送网紧凑单页：目的地行高及收藏按钮缩减，字体放大 15%，根据窗口尺寸与目的地数量智能使用单列、双列或三列，保留搜索、收藏、位置锁定与长名称。\n- 预设都市接驳：抵达大水晶后核验角色、世界及地图，已可交互直接接驳，不足时短距离自动靠近，避免跑到水晶脚下；跨界预设交互边缘也能自动补一步。\n- 接驳保护：避免重复付费传送、零距离寻路及其他导航任务被覆盖；切换角色、超时或结果不明确时安全停止。\n- 完整 Windows 编译、专项和既有自动回归通过；尚未游戏内实测。此次正式版本对应源码随发行包提供。",
+    "LastUpdate": 1798892325,
+    "Changelog": "- 修复出货后施工计数残留及重复弹窗：检测到本地气息后归档数量和施工用时、清零当前计数并取消排队弹窗。\n- 同会话、同服、同图、同分线、同轮次出货锁定，阻止迟到的采集、丢弃、制作、击杀回执或旧 CD 恢复已结束的计数；新核验轮次正常累计。\n- 保留未出货时因采集 CD 暂离地图的数量恢复、历史与手动清零功能；手动仍可查看历史。\n- 完整 Windows 编译、50/50 矮人棉专项和既有自动回归通过；尚未游戏内实测。对应源码随发行包提供。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
