@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.13.0.27",
+    "AssemblyVersion": "1.13.0.28",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.27/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.27/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.27/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.28/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.28/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.28/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1798900369,
-    "Changelog": "- 跨界传送全面重构：完整跨界、简约跨服与基本情报栏直接/预设入口共享都市传送网风格，28 个服务器在常规屏幕按四大区排列，窄屏自动切换双列或单列。\n- 复用现有 115% 字体，压缩按钮与留白；搜索、收藏、最近访问、预设路线、返回原服、窗口位置锁定及原有皮肤均保留。\n- 预设地图目录改为紧凑的可搜索卡片，保留版本、区域分类与已解锁水晶提示。原有目标 ID 核验、直接与预设跨界调用规则保持不变。\n- 完整 Windows 编译、自适应布局、目录筛选与既有自动回归通过；尚未游戏内视觉实测。对应源码随发行包提供。",
+    "LastUpdate": 1798901672,
+    "Changelog": "- 新增「紫罗兰 · 雾面」全局皮肤：深墨紫背景、银紫文字、薰衣草高光，细边框与雾面渐变。\n- 主监控、速览、跨界、都市传送、出货雷达、施工计数、ET 确认及其他 Fusion 窗口统一适配。设置 → 主题与布局 → 紫罗兰 · 雾面。\n- 保留现有五款皮肤及个人配色；切换回来恢复原独立设置。保留成功、失败、警告及项目辨识颜色，不改动游戏内业务逻辑。\n- Windows 编译、文字对比度、主题持久化及既有自动回归测试通过；尚未游戏内视觉实测。对应源码随发行包提供。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
