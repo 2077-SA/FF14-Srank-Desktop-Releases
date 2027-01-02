@@ -3,7 +3,7 @@
     "Author": "Aether",
     "Name": "FF14 Srank Fusion",
     "InternalName": "AetherGameBridge",
-    "AssemblyVersion": "1.13.0.22",
+    "AssemblyVersion": "1.13.0.23",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "2026.11.25.0000.0000",
     "MinimumDalamudVersion": "15.0.4.2",
@@ -17,12 +17,12 @@
       "GameBridge"
     ],
     "RepoUrl": "https://github.com/2077-SA/FF14-Srank-Desktop-Releases",
-    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.22/AetherGameBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.22/AetherGameBridge.zip",
-    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.22/AetherGameBridge.zip",
+    "DownloadLinkInstall": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.23/AetherGameBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.23/AetherGameBridge.zip",
+    "DownloadLinkTesting": "https://github.com/2077-SA/FF14-Srank-Dalamud-Releases/releases/download/fusion-v1.13.0.23/AetherGameBridge.zip",
     "IsTestingExclusive": false,
-    "LastUpdate": 1798833761,
-    "Changelog": "- 优化 S 怪预设与排车的连续寻路：目标坐标微变时，只要当前路径和终点仍符合最新安全距离就继续，不再无条件取消重算。\n- VN 短暂空闲持续确认 750ms 后才重试；实时安全校验及配置等待距离不放宽，违反安全范围立即停止。\n- 使用已核验的实际路线终点判断抵达；精确排点逻辑保持不变，重复等待地图链接合并，记录真实重试原因并减少对象扫描分配。\n- 通过完整 Windows 编译与自动回归；尚未游戏内实测。此正式版本对应源码随发行包提供。",
+    "LastUpdate": 1798872418,
+    "Changelog": "- 布隆特斯施工：抵达候选点后等待落地、动画、导航和物品动作状态稳定 750ms，不再因一次进食动作拒绝直接结束任务。\n- 通过已核验的普通品质水煮蛋背包槽位调用原生物品使用；就绪等待最多 15 秒，提交后校验实际减少一枚及进食状态，未知结果不重复消耗、不计点。\n- 完善原生进食诊断，保留未完成点位与本轮库存核验。\n- 完整 Windows 编译、专项及既有自动回归通过；尚未游戏内实测。此正式版本对应源码随发行包提供。",
     "IconUrl": "https://raw.githubusercontent.com/2077-SA/FF14-Srank-Dalamud-Releases/main/assets/fusion-crystal-radar.png"
   }
 ]
